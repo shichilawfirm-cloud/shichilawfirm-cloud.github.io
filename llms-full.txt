@@ -10247,7 +10247,7 @@ A：私下簽的和解書本身通常不是執行名義。依《公證法》第1
 - 告訴乃論：需要有告訴權的人提出告訴，檢察官才能起訴的罪名，例如普通傷害、公然侮辱、毀損。告訴要在知道犯人後六個月內提出，第一審辯論終結前可以撤回，撤回後不能再告。（延伸閱讀：https://defense.shichilawfirm.com/blog/complaint-offenses-who-can-file/）
 - 非告訴乃論：不需要被害人提告，檢察官知道犯罪事實就可以主動偵查與起訴的罪名，例如詐欺、恐嚇、肇事逃逸。被害人撤告或和解不會讓案件結束，只影響量刑與緩起訴、緩刑的評估。（延伸閱讀：https://defense.shichilawfirm.com/blog/sex-offense-settlement-and-complaint/）
 - 告訴期間：告訴乃論之罪的提告期限，依刑事訴訟法第237條自得為告訴之人知悉犯人時起算六個月。過了期間檢察官應為不起訴處分，與追訴權時效是不同概念。（延伸閱讀：https://defense.shichilawfirm.com/blog/complaint-period-vs-prosecution-limitation-guide/）
-- 追訴權時效：犯罪發生後超過一定期間，國家就不能再追訴的期限，依中華民國刑法第80條按最重本刑分為三十年、二十年、十年與五年。適用所有罪名，告訴乃論之罪也要同時看告訴期間。（延伸閱讀：https://defense.shichilawfirm.com/blog/complaint-period-vs-prosecution-limitation-guide/）
+- 追訴權時效：犯罪發生後超過一定期間，國家就不能再追訴的期限，依中華民國刑法第80條按最重本刑分為三十年、二十年、十年與五年。其中最重本刑為死刑、無期徒刑或十年以上有期徒刑之罪，發生死亡結果者不受該三十年期間限制；告訴乃論之罪也要同時看告訴期間。（延伸閱讀：https://defense.shichilawfirm.com/blog/complaint-period-vs-prosecution-limitation-guide/）
 - 警詢：司法警察以通知書請犯罪嫌疑人或證人到場製作筆錄的程序。犯罪嫌疑人依刑事訴訟法第27條可以選任律師在場，筆錄朗讀或閱覽後可以要求增刪。（延伸閱讀：https://defense.shichilawfirm.com/process/police-notice/）
 - 偵查：檢察官為了決定是否起訴而進行的調查階段，包含警詢、傳喚、搜索、鑑定與聲請羈押。偵查不公開，被告在這個階段原則上不能閱卷，但羈押審查是例外。（延伸閱讀：https://defense.shichilawfirm.com/blog/summons-prosecutor-investigation/）
 - 不起訴處分：檢察官偵查後認為犯罪嫌疑不足、行為不罰或已經撤告等情形，決定不把案件送法院的處分。告訴人不服可以在收到處分書後十日內聲請再議；處分確定後，原則上同一案件不能再起訴。（延伸閱讀：https://defense.shichilawfirm.com/blog/non-prosecution-final-reprosecution-guide/）
@@ -10268,7 +10268,7 @@ A：私下簽的和解書本身通常不是執行名義。依《公證法》第1
 - 具保（交保）：以繳納保證金代替羈押的處分，依刑事訴訟法第111條由檢察官或法院指定金額。被告逃匿時保證金會被沒入；案件結束後依刑事訴訟法第119條聲請發還。（延伸閱讀：https://defense.shichilawfirm.com/blog/bail-deposit-return-guide/）
 - 責付：把被告交給適當的人，例如家屬或雇主，由他負責讓被告隨傳隨到，依刑事訴訟法第115條作為羈押的替代手段。不用繳保證金，但違反時仍可能被再執行羈押。（延伸閱讀：https://defense.shichilawfirm.com/process/after-bail-conditions/）
 - 限制住居：命被告不得變更住所或居所的處分，依刑事訴訟法第116條常與具保、責付併用，讓傳票能送達。搬家要先向法院或檢察官陳報。（延伸閱讀：https://defense.shichilawfirm.com/process/after-bail-conditions/）
-- 限制出境出海：禁止被告離開台灣的處分，依刑事訴訟法第93條之2偵查中由檢察官逕行作成，期間最長八月；審判中由法院裁定並可延長。可以聲請撤銷或變更，急需出國要附證明。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-restriction-exit-guide/）
+- 限制出境出海：禁止被告離開台灣的處分，依刑事訴訟法第93條之2偵查中由檢察官逕行作成；依刑事訴訟法第93條之3，初次不得逾八月，有繼續限制必要時，檢察官須附具體理由，至遲於屆滿二十日前聲請法院裁定延長，第一次不得逾四月、第二次不得逾二月，以延長二次為限；被告逃匿而通緝期間不計入。審判中由法院裁定並可延長。可以聲請撤銷或變更，急需出國要附證明。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-restriction-exit-guide/）
 - 通緝：被告逃亡或藏匿時，依刑事訴訟法第84條由檢察官或法院發布，讓任何司法警察都可以逮捕。自行到案能撤銷通緝，但到案後仍可能被聲請羈押。（延伸閱讀：https://defense.shichilawfirm.com/process/wanted-warrant-surrender/）
 - 搜索票：法官簽發、允許司法警察進入住宅或特定處所搜索的文書，上面應記載案由、受搜索人、處所與有效期間。執行時應出示，住居人可以在場，扣押物品要給收據。（延伸閱讀：https://defense.shichilawfirm.com/blog/search-warrant-what-to-watch/）
 - 扣押：司法警察、檢察官或法院暫時取走可能作為證據或應沒收的物品，例如手機、帳冊。扣押物沒有留存必要時依刑事訴訟法第142條應發還，也可以聲請暫時發還。（延伸閱讀：https://defense.shichilawfirm.com/blog/seized-property-return-guide/）
@@ -10286,8 +10286,8 @@ A：私下簽的和解書本身通常不是執行名義。依《公證法》第1
 - 閱卷：辯護人檢閱、抄錄或複製案件卷宗與證物的權利，依刑事訴訟法第33條原則在起訴後行使；偵查中的羈押審查依第33條之1例外可以閱卷。被告本人可以請求給付卷證影本。（延伸閱讀：https://defense.shichilawfirm.com/blog/investigation-file-review-guide/）
 - 傳聞證據：被告以外的人在法庭外所做的陳述，拿來證明陳述內容為真，依刑事訴訟法第159條原則不得作為證據。警詢筆錄、檢察官偵訊筆錄與公務文書各有例外規定。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-hearsay-evidence-guide/）
 - 證據能力：證據可以進入法庭被法院審酌的資格。違法取得的證據、未經具結的證言或違反傳聞法則的陳述，可能沒有證據能力；有證據能力之後，還要由法院判斷證明力。（延伸閱讀：https://defense.shichilawfirm.com/blog/interrogation-recording-improper-questioning/）
-- 保全證據：證據有滅失、偽造或難以使用之虞時，告訴人、被告或辯護人依刑事訴訟法第219條之1聲請檢察官或法院先行搜索、扣押、鑑定或訊問證人的程序。檢察官五日內未處理，可以直接向法院聲請。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-evidence-preservation-guide/）
-- 拒絕證言：證人在法定情形下可以不回答特定問題的權利，例如與被告有配偶或一定親屬關係、回答可能讓自己被追訴、涉及業務秘密。有拒絕證言權仍須到庭，只能就個別問題主張。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-witness-subpoena-guide/）
+- 保全證據：證據有滅失、偽造或難以使用之虞時，告訴人、犯罪嫌疑人、被告或辯護人可在偵查中依刑事訴訟法第219條之1聲請檢察官先行搜索、扣押、鑑定或訊問證人的保全處分。檢察官駁回，或受理後五日內未為保全處分時，聲請人得逕向該管法院聲請。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-evidence-preservation-guide/）
+- 拒絕證言：證人在法定情形下得拒絕證言的權利，例如符合親屬等身分關係、自陷刑責或涉及業務秘密。刑事訴訟法第180條以法定身分關係為拒證事由；刑事訴訟法第181條所定自己或法定關係人受刑事追訴或處罰的風險，則須依具體問題判斷。仍應依法到庭，並依刑事訴訟法第183條釋明拒絕原因。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-witness-subpoena-guide/）
 - 偽證罪：證人在法院或檢察官面前具結後，就案情重要事項故意虛偽陳述的罪，依中華民國刑法第168條有期徒刑最高七年。警詢沒有具結，不成立偽證罪；裁判確定前自白可減輕或免除。（延伸閱讀：https://defense.shichilawfirm.com/blog/witness-perjury-risk-guide/）
 - 撤回起訴：檢察官在第一審辯論終結前，發現有應不起訴或以不起訴為適當的情形，依刑事訴訟法第269條以撤回書撤回公訴。撤回書視為不起訴處分書，被告不能自行要求撤回。（延伸閱讀：https://defense.shichilawfirm.com/blog/prosecutor-withdrawal-indictment-guide/）
 
