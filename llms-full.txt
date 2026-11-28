@@ -10304,7 +10304,7 @@ A：私下簽的和解書本身通常不是執行名義。依《公證法》第1
 - 數罪併罰：裁判確定前犯數罪時，依中華民國刑法第50條、第51條把各罪刑度合併定一個應執行刑，有期徒刑在最長刑期以上、總和以下，不超過三十年。由檢察官聲請最後事實審法院裁定。（延伸閱讀：https://defense.shichilawfirm.com/blog/combined-sentences-multiple-crimes/）
 - 羈押日數折抵：判決確定前因本案被羈押的日數，依中華民國刑法第37條之2一日折抵有期徒刑或拘役一日；接續羈押前的逮捕拘提日也可折算。執行通知漏算時可以聲明異議。（延伸閱讀：https://defense.shichilawfirm.com/blog/detention-days-sentence-credit-guide/）
 - 沒收與追徵：法院把犯罪所得、犯罪工具收歸國有的處分，依中華民國刑法第38條之1不以扣案為前提；原物不能沒收時追徵價額。已實際發還被害人的部分不再沒收。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-proceeds-confiscation-compensation-guide/）
-- 刑事補償：被羈押後獲不起訴或無罪確定的人，依刑事補償法請求國家補償，羈押每日三千至五千元，應在確定後二年內向原處分或裁判機關聲請。有故意或重大過失致受羈押者可能不予補償。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-compensation-detention-guide/）
+- 刑事補償：被羈押後獲不起訴或無罪確定的人，依刑事補償法請求國家補償，羈押每日三千至五千元，應在確定後二年內向原處分或裁判機關聲請。有無不得補償或得不補償的法定事由，仍須另行審查；依刑事補償法第4條，補償事由須因受害人意圖招致犯罪嫌疑而為法定誤導偵查或審判行為所致，且有經合法調查的證據證明，受理機關才得依該條不予補償。可歸責情形另依刑事補償法第8條審酌補償金額。（延伸閱讀：https://defense.shichilawfirm.com/blog/criminal-compensation-detention-guide/）
 - 執行傳票：判決確定後，檢察官通知受刑人到地檢署報到入監或繳納罰金的文書，依刑事訴訟法第469條不到場可以拘提。重病、懷胎等情形可以聲請停止執行。（延伸閱讀：https://defense.shichilawfirm.com/process/execution-notice-report-to-prison/）
 
 ### 常見罪名與責任
