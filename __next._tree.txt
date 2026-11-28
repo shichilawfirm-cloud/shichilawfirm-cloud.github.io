@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/2g2a8mg-b_n9j.css","style"]
+:HL["/_next/static/chunks/3yv4wewshfmb8.css","style"]
 :HL["/_next/static/media/oswald_latin-s.p.30h3uqxljgbjh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/gen/hero.webp","image",{"fetchPriority":"high"}]
 :HL["/images/gen/lawyer-avatar.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"S2kIi4ODWFpbfWUSL0gnF"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"x7hRTrGBkPLXLtLKVlZld"}
