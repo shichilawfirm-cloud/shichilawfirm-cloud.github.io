@@ -4084,6 +4084,7 @@ A：有可能。對方先挑釁不會讓你的威脅內容變成合法。雙方�
 - 《中華民國刑法》第278條：重傷罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=278）
 - 《中華民國刑法》第287條：告訴乃論（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=287）
 - 《刑事訴訟法》第31條：強制辯護（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=31）
+- 《刑事訴訟法》第31條之1：偵查中羈押審查之指定辯護（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=31-1）
 - 《刑事訴訟法》第95條：訊問前應告知事項（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=95）
 - 《刑事訴訟法》第101條：羈押要件（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=101）
 
@@ -4099,7 +4100,7 @@ A：可能適用中止犯。刑法第27條第1項規定，已著手實行而因�
 Q：殺人未遂案件會被羈押嗎？
 A：有較高的風險。刑事訴訟法第101條第1項第3款規定，所涉罪名的法定刑是死刑、無期徒刑，或最輕本刑為五年以上有期徒刑之罪，有相當理由認為有逃亡或滅證、勾串之虞者，得羈押。是否羈押仍由法院依個案審查。
 Q：殺人未遂案件一定要有律師嗎？
-A：審判中是。刑事訴訟法第31條第1項第1款規定，最輕本刑為三年以上有期徒刑的案件，審判中未選任辯護人者，審判長應指定公設辯護人或律師為被告辯護。偵查階段則由被告自行決定是否選任。
+A：審判中是。刑事訴訟法第31條第1項第1款規定，最輕本刑為三年以上有期徒刑的案件，審判中未選任辯護人者，審判長應指定公設辯護人或律師為被告辯護。一般偵查訊問原則上可自行選任辯護人，法定法律扶助情形另有規定；但依刑事訴訟法第31條之1第1項，偵查中羈押審查未選任辯護人時，審判長應指定公設辯護人或律師。例外須等候指定辯護人逾四小時未到場，且經被告主動請求訊問，兩項條件同時具備。
 
 ### 把人關起來或不讓人走，會構成什麼罪？
 網址：https://defense.shichilawfirm.com/blog/unlawful-confinement-penalty/
