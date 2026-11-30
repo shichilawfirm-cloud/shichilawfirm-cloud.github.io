@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
-:HL["/_next/static/chunks/2g2a8mg-b_n9j.css","style"]
+:HL["/_next/static/chunks/3yv4wewshfmb8.css","style"]
 :HL["/_next/static/media/oswald_latin-s.p.30h3uqxljgbjh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:T1f54,/* Keep the familiar LINE buttons. Identity attribution runs in the background. */
 (function () {
@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","complaint-withdrawal-criminal-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","complaint-withdrawal-criminal-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2g2a8mg-b_n9j.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"REjgt0tlXejzPLHWLUfXA"}
+0:{"P":null,"c":["","blog","complaint-withdrawal-criminal-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","complaint-withdrawal-criminal-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3yv4wewshfmb8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"hu3nAmR4wL1-1JiuXoCoQ"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/233oh-ephures.js"],"Header"]
@@ -152,7 +152,7 @@ c:Tf5c,{"@context":"https://schema.org","@graph":[{"@type":["LegalService","Atto
 6:["$","$1","c",{"children":[null,["$","$Ld",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Le",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 7:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/233oh-ephures.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
 9:["$","$1","h",{"children":[null,["$","$L20",null,{"children":"$L21"}],["$","div",null,{"hidden":true,"children":["$","$L22",null,{"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L23"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2g2a8mg-b_n9j.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3yv4wewshfmb8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 24:I[28090,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/233oh-ephures.js"],"FloatingBars"]
 25:I[58541,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/233oh-ephures.js"],"default"]
 26:I[61705,["/_next/static/chunks/368k6g7qjvarj.js"],"EntryChooser"]
@@ -210,7 +210,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2g2a8mg-b_n9j
 <h2 id="s1">和解後就算正式撤告嗎？</h2>
 <p>在調解室簽名或私下收受賠償，只能證明雙方曾達成一定約定。撤回告訴則是訴訟法上的程序行為，應由有權告訴人向承辦的檢察官或法院明確表示撤回。</p>
 <p>先確認和解書是否載有撤回告訴的意思，再確認撤告狀或庭上陳述是否進入案件紀錄。「互不追究」等文字，不能一概取代正式撤告。</p>
-<p>偵查中若發現告訴乃論之罪尚未經告訴，依<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=242" rel="noopener noreferrer">刑事訴訟法第242條</a>第3項，檢察官或司法警察官會在被害人到案陳述時訊問是否告訴，並記明筆錄。先前在筆錄中如何表示、後來因和解改變意思，都宜以書面清楚呈現，避免程序紀錄前後不一。</p>
+<p>偵查中若發現告訴乃論之罪尚未經告訴，依<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=242" rel="noopener noreferrer">刑事訴訟法第242條</a>第2項，檢察官或司法警察官會在被害人到案陳述時訊問是否告訴，並記明筆錄。先前在筆錄中如何表示、後來因和解改變意思，都宜以書面清楚呈現，避免程序紀錄前後不一。</p>
 <h2 id="s2">哪些罪名撤告後才可能停止程序？</h2>
 <p>收到報案三聯單或傳票時，先看涉案罪名是否依法「須告訴乃論」。只有法律明文把告訴列為追訴條件的犯罪，合法撤回後才會發生終止該罪程序的效果。</p>
 <p>例如，<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;flno=287" rel="noopener noreferrer">中華民國刑法第287條</a>規定特定傷害犯罪須告訴乃論；<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;flno=314" rel="noopener noreferrer">中華民國刑法第314條</a>及<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;flno=357" rel="noopener noreferrer">中華民國刑法第357條</a>，也分別就其規範範圍內的名譽、信用及毀棄損壞相關犯罪設有告訴乃論規定。普通傷害的和解、撤告期限與易科罰金可再對照<a href="/blog/injury-sentence-settlement-withdrawal-fine/" rel="noopener noreferrer">傷害罪會判多久</a>；實際仍要核對被告所涉的具體條文，不能只憑日常所稱的「傷害案」或「毀損案」判斷。</p>
