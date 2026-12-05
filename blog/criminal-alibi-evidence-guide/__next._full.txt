@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","criminal-alibi-evidence-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","criminal-alibi-evidence-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","criminal-alibi-evidence-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","criminal-alibi-evidence-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -202,10 +202,10 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 47:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"警詢、偵查與審判中，應如何提出不在場證據？"}]]}]
 48:["$","li","s8",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"08"}],["$","a",null,{"href":"#s8","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"準備不在場證明時，哪些行為反而會增加風險？"}]]}]
 49:["$","li","s9",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"09"}],["$","a",null,{"href":"#s9","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"不在場證明常見問題"}]]}]
-4c:T1f8f,<p>不在場抗辯不是只說一句「我沒有去」。真正能被查驗的資料，必須回答誰、在何時、位於何處，以及資料如何產生、由誰保管。越容易被覆寫的證據，越需要先保存，再決定何時陳述。</p>
+4c:T1f99,<p>不在場抗辯不是只說一句「我沒有去」。真正能被查驗的資料，必須回答誰、在何時、位於何處，以及資料如何產生、由誰保管。越容易被覆寫的證據，越需要先保存，再決定何時陳述。</p>
 <h2 id="s1">被指控犯罪但當時不在場，第一步該做什麼？</h2>
 <p>先固定指控的日期、時間區間、地點與行為，再把前後行程列成時間軸。保留原始手機、檔案、帳號紀錄、紙本憑證與裝置，不要重設手機、刪除訊息或只擷取有利片段。</p>
-<p>優先找可能迅速消失的資料，例如店家與社區監視器、門禁、停車、叫車、工作排班及平台登入紀錄。若尚未掌握警方指控內容，可先參考<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知的準備方式</a>及<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署偵查庭流程</a>。</p>
+<p>優先找可能迅速消失的資料，例如店家與社區監視器、門禁、停車、叫車、工作排班及平台登入紀錄。若尚未掌握警方指控內容，可先參考<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知的準備方式</a>及<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署偵查庭流程</a>。</p>
 <h2 id="s2">什麼是不在場證明？被告要自己證明無罪嗎？</h2>
 <p>不在場證明，是用客觀資料檢驗被告在關鍵時段能否出現在犯罪地點。依<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=154" rel="noopener noreferrer">《刑事訴訟法》第154條</a>，被告未經審判證明有罪確定前推定無罪，犯罪事實應依證據認定；<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=161" rel="noopener noreferrer">《刑事訴訟法》第161條</a>則規定檢察官就被告犯罪事實負舉證責任。</p>
 <p>被告提出有利證據，不會把法定舉證責任整體倒置，但能讓警方、檢察官或法院檢驗另一種可能。資料是否足以排除指控，仍須和卷內其他證據一起判斷，不能保證單一定位或一名證人就會導向無罪。</p>
@@ -220,7 +220,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <p>最有價值的通常不是資料數量，而是不同來源能否在相同時間點相互印證。</p>
 <h2 id="s4">如何把零散資料整理成可檢驗的時間軸？</h2>
 <p>以被指控時段為中心，向前後延伸排列每個節點。每一列至少記錄時間、地點、行為、原始來源、保管人、取得日期與待證事項。不同設備時間可能有誤差，應主動標示，而不是自行調整檔案時間讓資料看起來一致。</p>
-<p>把「親身記得」「文件顯示」「他人告知」分開。尚無資料的空白就保留空白，矛盾處也要列出，避免在<a href="/blog/criminal-confession-evidence-guide/" rel="noopener noreferrer">警詢筆錄</a>中把推測說成親身經歷。</p>
+<p>把「親身記得」「文件顯示」「他人告知」分開。尚無資料的空白就保留空白，矛盾處也要列出，避免在<a href="/blog/police-night-interrogation-rights-guide/" rel="noopener noreferrer">警詢筆錄</a>中把推測說成親身經歷。</p>
 <h2 id="s5">截圖、定位與數位檔案要怎麼保存？</h2>
 <p>優先保留完整原始檔、前後文、檔案資訊與原始裝置。製作副本時，記錄來源、取得時間、保存者及操作步驟。技術上可行時可計算雜湊值，協助比對某個副本之後是否改變；但雜湊值不能單獨證明內容真實、帳號屬於誰或取得方法合法。</p>
 <p>不要登入他人帳號、破解設備或擅取第三人資料。自己無權取得的基地台、平台或店家資料，應請有權機關依法調取。</p>

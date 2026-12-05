@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","drug-driving-penalty",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","drug-driving-penalty","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","drug-driving-penalty",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","drug-driving-penalty","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -202,7 +202,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 47:["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"05"}]
 48:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"被攔下來的那幾分鐘，現場怎麼應對？"}]
 49:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"收到地檢署傳票或交通裁決書之後，依序處理這五件事"}]]}]
-4c:T2d85,<p><strong>毒駕先分清楚三種法律後果：</strong></p>
+4c:T2d86,<p><strong>毒駕先分清楚三種法律後果：</strong></p>
 <table>
 <thead>
 <tr>
@@ -289,9 +289,9 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>拿到檢驗報告</strong>：確認檢驗的品項、濃度與送驗過程。</li>
 <li><strong>保存用藥與就醫紀錄</strong>：這些資料可能有助於說明。</li>
 <li><strong>注意裁決書上的期限</strong>：救濟方式以裁決書記載為準。</li>
-<li><strong>找律師看卷</strong>：做筆錄前的準備見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>，收到傳票見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。</li>
+<li><strong>找律師看卷</strong>：做筆錄前的準備見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>，收到傳票見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。</li>
 </ol>
-<p>如果當天驗的是酒精而不是毒品，處理可參考<a href="/blog/drunk-driving-first-offense-guide/" rel="noopener noreferrer">酒駕初犯怎麼辦</a>；造成他人受傷的，見<a href="/blog/car-accident-first-steps/" rel="noopener noreferrer">車禍過失傷害第一步</a>與<a href="/criminal-defense/traffic-injury/" rel="noopener noreferrer">交通傷害案件辯護</a>。</p>
+<p>如果當天驗的是酒精而不是毒品，處理可參考<a href="/blog/breath-test-refusal-dui-guide/" rel="noopener noreferrer">酒駕初犯怎麼辦</a>；造成他人受傷的，見<a href="/blog/car-accident-first-steps/" rel="noopener noreferrer">車禍過失傷害第一步</a>與<a href="/criminal-defense/traffic-injury/" rel="noopener noreferrer">交通傷害案件辯護</a>。</p>
 <h2 id="s7">本文依據哪些官方法源？</h2>
 <p>本文引用的法源：</p>
 <ul>

@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","non-prosecution-final-reprosecution-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","non-prosecution-final-reprosecution-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","non-prosecution-final-reprosecution-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","non-prosecution-final-reprosecution-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -206,7 +206,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 4b:["$","li","s10",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"10"}],["$","a",null,{"href":"#s10","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"再議、准許提起自訴、緩起訴撤銷與再行起訴怎麼分？"}]]}]
 4c:["$","li","s11",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"11"}],["$","a",null,{"href":"#s11","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"要評估是否違反第260條，應準備哪些文件？"}]]}]
 4d:["$","li","s12",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"12"}],["$","a",null,{"href":"#s12","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"不起訴確定後的常見問題有哪些？"}]]}]
-50:T4b75,<p>收到不起訴處分書，並不等於任何人從此都不能再報案，也不代表檢察官可以只因對方再次陳述，就把同一案件原封不動重新起訴。判斷時須依序確認不起訴是否已確定、前後是否為「同一案件」，以及有沒有《刑事訴訟法》第260條明定的新事實、新證據或特定再審原因。</p>
+50:T4b6f,<p>收到不起訴處分書，並不等於任何人從此都不能再報案，也不代表檢察官可以只因對方再次陳述，就把同一案件原封不動重新起訴。判斷時須依序確認不起訴是否已確定、前後是否為「同一案件」，以及有沒有《刑事訴訟法》第260條明定的新事實、新證據或特定再審原因。</p>
 <h2 id="s1">不起訴確定後，案件是不是永遠不會再開？</h2>
 <p>不是絕對不會，但法律設有明確門檻。<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=260" rel="noopener noreferrer">《刑事訴訟法》第260條</a>規定，不起訴處分已確定，或緩起訴處分期滿未經撤銷後，對於同一案件原則上不得再行起訴。只有下列情形之一，才可能突破這項限制：</p>
 <ol>
@@ -214,7 +214,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li>有《刑事訴訟法》第420條第1項第1款、第2款、第4款或第5款所定得為再審原因的情形。</li>
 </ol>
 <p>因此，確定不起訴具有法律上的安定效果，但它不是法院作成的無罪判決，也不能描述成「永久、無條件免責」。是否能再行起訴，仍須逐項檢查前後案件、資料及法定例外。</p>
-<p>緩起訴則要特別區分時間點。只有<strong>緩起訴期間屆滿且未經撤銷</strong>，才進入《刑事訴訟法》第260條的規範；如果在期間內依<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=253-3" rel="noopener noreferrer">《刑事訴訟法》第253條之3</a>撤銷緩起訴，法律效果是原案件繼續偵查或起訴，應另看<a href="/blog/deferred-prosecution-revocation-guide/" rel="noopener noreferrer">緩起訴被撤銷怎麼辦</a>，不能和本篇混為一談。</p>
+<p>緩起訴則要特別區分時間點。只有<strong>緩起訴期間屆滿且未經撤銷</strong>，才進入《刑事訴訟法》第260條的規範；如果在期間內依<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=253-3" rel="noopener noreferrer">《刑事訴訟法》第253條之3</a>撤銷緩起訴，法律效果是原案件繼續偵查或起訴，應另看<a href="/blog/probation-revocation-guide/" rel="noopener noreferrer">緩起訴被撤銷怎麼辦</a>，不能和本篇混為一談。</p>
 <h2 id="s2">怎麼確認不起訴處分已經確定？</h2>
 <p>先找齊文件，不要只憑承辦人電話、網路查詢畫面或對方轉述判斷。依<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=255" rel="noopener noreferrer">《刑事訴訟法》第255條</a>，檢察官作成不起訴等處分，應製作處分書敘述理由，並將正本送達告訴人、告發人、被告及辯護人。</p>
 <p>處分書送達後，還要核對後續救濟狀態：</p>
@@ -285,7 +285,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>保留原始資料</strong>：不要刪除訊息、修改檔案或聯絡關係人統一說法；應保存可核對的原始版本與取得來源。</li>
 <li><strong>依法提出程序意見</strong>：若認為是同一案件又無第260條例外，可在偵查或審判中具體說明，但不能只以一句「之前不起訴」取代事實與卷證比對。</li>
 </ol>
-<p>若通知來自地檢署，可先閱讀<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>；若需要理解偵查中閱卷限制，可另看<a href="/blog/investigation-file-review-guide/" rel="noopener noreferrer">偵查中可以閱卷嗎</a>。</p>
+<p>若通知來自地檢署，可先閱讀<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>；若需要理解偵查中閱卷限制，可另看<a href="/blog/investigation-file-review-guide/" rel="noopener noreferrer">偵查中可以閱卷嗎</a>。</p>
 <h2 id="s9">若違反第260條再行起訴，法院會怎麼處理？</h2>
 <p><a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=303" rel="noopener noreferrer">《刑事訴訟法》第303條第4款</a>規定，案件曾經不起訴處分、撤回起訴，或緩起訴期滿未經撤銷，檢察官違反《刑事訴訟法》第260條第1項再行起訴時，法院應諭知<strong>不受理判決</strong>。</p>
 <p>不受理是程序上的判決，不等於法院已經就全部犯罪事實調查後作成無罪判決。法院仍須先判斷：</p>

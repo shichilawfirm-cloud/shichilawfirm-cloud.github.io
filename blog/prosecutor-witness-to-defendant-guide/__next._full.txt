@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","prosecutor-witness-to-defendant-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","prosecutor-witness-to-defendant-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","prosecutor-witness-to-defendant-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","prosecutor-witness-to-defendant-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -212,7 +212,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 51:["$","li","s16",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"16"}],["$","a",null,{"href":"#s16","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"偵查庭結束後，接下來會發生什麼？"}]]}]
 52:["$","li","s17",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"17"}],["$","a",null,{"href":"#s17","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"偵查庭結束後，應保存什麼並做哪些事？"}]]}]
 53:["$","li","s18",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"18"}],["$","a",null,{"href":"#s18","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"常見問題有哪些？"}]]}]
-56:T5d50,<h2 id="s1">收到地檢署傳票，是否代表已經被起訴？</h2>
+56:T5d5d,<h2 id="s1">收到地檢署傳票，是否代表已經被起訴？</h2>
 <p><strong>不是。</strong>偵查庭是檢察官在起訴前調查事實與證據的程序，不是法院的審判庭。傳票只表示檢察官依法通知特定人到場，不能單從收到傳票推論最後會起訴、不起訴或判刑。</p>
 <p>依《刑事訴訟法》第71條，偵查中傳喚被告的傳票由檢察官簽名，並應記載被告資料、案由、到場時間與地點，以及沒有正當理由卻不到場可能被拘提。依同法第175條，傳喚證人的傳票同樣由檢察官簽名，並應記載待證事由、到場時間與地點、不到場的效果，以及證人得請求日費與旅費。</p>
 <p>所以，第一個問題不是「會不會被關」，而是「傳票以什麼身分通知我、要調查什麼」。若傳票用語不清楚，應向承辦股確認；承辦人未必會在電話中揭露全部案情，這不代表可以自行猜測。</p>
@@ -259,7 +259,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <h2 id="s5">地檢署傳票寫「證人」，為什麼訊問中可能改列被告？</h2>
 <p>一張證人傳票，只表示檢察官在發出傳票時以證人身分通知你到場，不是對整場偵查庭身分不變的保證。檢察官可能從卷內資料、同案關係人的說法，或你在庭上的回答，發現問題已由「你看到什麼」轉為「你是否參與」。此時，程序角色及可行使的權利都可能改變。</p>
 <p>常見轉折包括：原本詢問他人的行為，接著要求你解釋自己的收款、交付物品、帳戶使用、對話內容或分工；問題開始以「為什麼這樣做」「是否知道用途」為核心；或檢察官直接表示將改以被告身分訊問。這些訊號不表示一定有罪，卻表示回答已可能影響你本人的刑事責任。</p>
-<p>如果到庭前還不清楚證人與被告的基本差異，可先看<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>；警察通知階段則另見<a href="/blog/police-notice-witness-or-suspect/" rel="noopener noreferrer">警察通知當證人或嫌疑人</a>。</p>
+<p>如果到庭前還不清楚證人與被告的基本差異，可先看<a href="/blog/prosecutor-witness-to-defendant-guide/#s2" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>；警察通知階段則另見<a href="/blog/police-notice-witness-or-suspect/" rel="noopener noreferrer">警察通知當證人或嫌疑人</a>。</p>
 <h2 id="s6">證人與被告的權利，有哪些關鍵差別？</h2>
 <p>兩種身分都應據實確認筆錄，但回答義務、拒答依據與律師角色並不相同：</p>
 <table>
@@ -349,7 +349,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>客觀細節</strong>：日期、金額、帳戶、人物、對話先後及否定詞有無錯誤；</li>
 <li><strong>更正結果</strong>：要求增刪或附記的內容是否已實際寫入，而非只得到口頭回覆。</li>
 </ul>
-<p>先前說法與現在不同時，不要為了表面一致而改寫記憶；應說明差異來自看過新資料、先前誤解問題，或當時確實記不清楚。供述如何被法院評價，仍須看取得過程與其他證據，可接著閱讀<a href="/blog/criminal-confession-evidence-guide/" rel="noopener noreferrer">刑事自白與供述的證據判斷</a>。</p>
+<p>先前說法與現在不同時，不要為了表面一致而改寫記憶；應說明差異來自看過新資料、先前誤解問題，或當時確實記不清楚。供述如何被法院評價，仍須看取得過程與其他證據，可接著閱讀<a href="/blog/police-night-interrogation-rights-guide/" rel="noopener noreferrer">刑事自白與供述的證據判斷</a>。</p>
 <h2 id="s15">去偵查庭會被羈押嗎？</h2>
 <p>收到傳票本身，不能推論一定會被羈押。是否涉及逮捕、聲請羈押或其他強制處分，要看案件證據、程序狀態與法定要件；也不能因為是自行到場，就保證當天一定可以直接離開。</p>
 <p>若檢察官訊問後另向法院聲請羈押，最後是否羈押由法院審查決定。家屬可先查看<a href="/process/detention-hearing/" rel="noopener noreferrer">家人被聲押怎麼辦</a>及<a href="/criminal-defense/bail/" rel="noopener noreferrer">羈押庭、聲請具保服務</a>，但不要在尚未確認程序前，把一般傳票和聲押程序混為一談。</p>

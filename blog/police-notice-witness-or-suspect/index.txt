@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","police-notice-witness-or-suspect",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","police-notice-witness-or-suspect","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","police-notice-witness-or-suspect",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","police-notice-witness-or-suspect","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -203,7 +203,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"以證人身分到場，什麼時候會變成被告？"}]]}]
 49:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"筆錄做完，簽名前要檢查什麼？"}]]}]
 4a:["$","li","s8",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"08"}],["$","a",null,{"href":"#s8","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"在台中或嘉義被通知當證人，要注意什麼？"}]]}]
-4d:T2958,<p><strong>被通知當證人，和被通知當犯罪嫌疑人，是兩種不同的法律地位。</strong>警詢階段的證人通知沒有拘提規定，但檢察官或法院的證人傳票有罰鍰與拘提的效果。到場前先確認自己的身分與案由，並知道哪些情況下可以拒絕證言。</p>
+4d:T295d,<p><strong>被通知當證人，和被通知當犯罪嫌疑人，是兩種不同的法律地位。</strong>警詢階段的證人通知沒有拘提規定，但檢察官或法院的證人傳票有罰鍰與拘提的效果。到場前先確認自己的身分與案由，並知道哪些情況下可以拒絕證言。</p>
 <h2 id="s1">收到通知，怎麼分辨自己是證人還是嫌疑人？</h2>
 <ol>
 <li><strong>看文書名稱與記載</strong>：通知犯罪嫌疑人的依據是《刑事訴訟法》第71條之1，通知證人的依據是同法第196條之1。文書上通常會記載受通知人的身分與案由。</li>
@@ -277,7 +277,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 </ol>
 <h2 id="s8">在台中或嘉義被通知當證人，要注意什麼？</h2>
 <p>通知你的機關不一定在住家附近，案件可能由外縣市的警察機關或地檢署承辦。以通知書或傳票記載的承辦單位為準，先確認地點與時間再前往。</p>
-<p>之後若收到地檢署的證人傳票，程序上會有具結與偽證責任，可參考<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。服務地點見<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>，作者經歷見<a href="/lawyers/zhang-rong-cheng/" rel="noopener noreferrer">張榮成律師</a>。</p>
+<p>之後若收到地檢署的證人傳票，程序上會有具結與偽證責任，可參考<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。服務地點見<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>，作者經歷見<a href="/lawyers/zhang-rong-cheng/" rel="noopener noreferrer">張榮成律師</a>。</p>
 <h2 id="s9">本文依據哪些官方法源？</h2>
 <p>本文引用的法源：</p>
 <ul>

@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","drug-urine-test-positive-defense",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","drug-urine-test-positive-defense","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","drug-urine-test-positive-defense",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","drug-urine-test-positive-defense","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -213,7 +213,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 52:["$","li","s16",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"16"}],["$","a",null,{"href":"#s16","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"收到DNA採樣的傳票或通知書：哪些罪名才要採？"}]]}]
 53:["$","li","s17",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"17"}],["$","a",null,{"href":"#s17","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"我是證人不是被告，也會被要求檢查身體嗎？"}]]}]
 54:["$","li","s18",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"18"}],["$","a",null,{"href":"#s18","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"認為採樣不合法：撤銷、變更或抗告怎麼聲請？"}]]}]
-57:T54d9,<p><strong>被拘提或逮捕之後的採尿，時間大致是這樣走的：</strong></p>
+57:T54f5,<p><strong>被拘提或逮捕之後的採尿，時間大致是這樣走的：</strong></p>
 <ol>
 <li><strong>被拘提或逮捕到案</strong>：記下幾點。這個時點，是後面聲請觀察勒戒二十四小時期限的起算點（《毒品危害防制條例》第23條之1第1項）。</li>
 <li><strong>採尿</strong>：一般情形，警察要先報請檢察官許可，才能違反你的意願、以非侵入方式採取（《刑事訴訟法》第205條之2第2項）。</li>
@@ -343,7 +343,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li>供述、通訊、影像或其他證據能證明什麼；</li>
 <li>檢方起訴的具體施用時間與方式。</li>
 </ul>
-<p>同樣地，陽性也不應被延伸成「一定持有」「一定販賣」。施用、持有、轉讓、意圖販賣而持有與販賣，是不同構成要件；可參考<a href="/blog/drug-case-sentence-guide/" rel="noopener noreferrer">毒品案件刑度與程序</a>及<a href="/criminal-defense/drugs/" rel="noopener noreferrer">毒品案件辯護服務</a>。</p>
+<p>同樣地，陽性也不應被延伸成「一定持有」「一定販賣」。施用、持有、轉讓、意圖販賣而持有與販賣，是不同構成要件；可參考<a href="/blog/drug-source-confession-sentence-reduction-guide/" rel="noopener noreferrer">毒品案件刑度與程序</a>及<a href="/criminal-defense/drugs/" rel="noopener noreferrer">毒品案件辯護服務</a>。</p>
 <h2 id="s13">驗尿陽性後，一定會判刑嗎？</h2>
 <p>不一定。《毒品危害防制條例》第10條雖規定施用第一級毒品處六月以上五年以下有期徒刑，施用第二級毒品處不超過三年的有期徒刑，但同條例另設觀察、勒戒、強制戒治及戒癮治療制度。</p>
 <p>依《毒品危害防制條例》第20條，符合規定的施用案件，檢察官原則上聲請法院裁定觀察、勒戒；觀察、勒戒後依有無繼續施用傾向，可能不起訴或進入強制戒治。同條例第24條也容許檢察官在符合法定條件時，作成附條件緩起訴並安排戒癮治療或其他處遇。</p>
@@ -357,7 +357,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li>核對檢體編號、採尿與送驗單位、日期及監管資料。</li>
 <li>在警詢或偵查庭前先整理能確認與不能確認的事項，不為了看起來合理而猜測。</li>
 </ol>
-<p>收到警方通知可先看<a href="/blog/police-notice-witness-or-suspect/" rel="noopener noreferrer">證人與嫌疑人身分差別</a>；收到地檢署傳票則可看<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">偵查庭應對流程</a>。</p>
+<p>收到警方通知可先看<a href="/blog/police-notice-witness-or-suspect/" rel="noopener noreferrer">證人與嫌疑人身分差別</a>；收到地檢署傳票則可看<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">偵查庭應對流程</a>。</p>
 <h2 id="s15">要抽血，必須先有誰核准的許可書？</h2>
 <p>血液規定在第205條之1第1項：鑑定人因鑑定的必要，得經審判長、受命法官或檢察官許可，採取分泌物、排泄物、血液、毛髮或其他出自或附著身體的物。同條第2項規定，這些處分應在第204條之1第2項的許可書中載明。為鑑定而檢查身體，也一樣要經許可（第204條）。</p>
 <p>許可書拿到手，依第204條之1看這幾項：</p>

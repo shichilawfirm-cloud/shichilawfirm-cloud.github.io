@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","child-abuse-reporting-liability",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","child-abuse-reporting-liability","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","child-abuse-reporting-liability",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","child-abuse-reporting-liability","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -200,7 +200,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 45:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 46:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"管教前先自問：哪些面向最容易讓管教變成虐待？"}]
 47:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"被通報虐童、被警察通知做筆錄，家長要先做什麼？"}]]}]
-4a:T27ad,<p><strong>關於「打小孩」，家長最常有三個誤會：</strong></p>
+4a:T27b2,<p><strong>關於「打小孩」，家長最常有三個誤會：</strong></p>
 <ol>
 <li><strong>「我是他爸／媽，怎麼管教都可以。」</strong> 其實《民法》第1085條只允許父母在<strong>必要範圍內</strong>懲戒子女，不是任意處罰。</li>
 <li><strong>「沒打出傷，就不算犯罪。」</strong> 其實刑法第277條的傷害罪，傷害「健康」也算；第286條針對未成年人，也不只看有沒有外傷。</li>
@@ -345,7 +345,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>整理事發經過</strong>：時間、地點、起因、你做了什麼、孩子的反應，越具體越好。</li>
 <li><strong>不要補寫或修改紀錄</strong>，已存在的訊息、影像要原樣保存。</li>
 <li><strong>需要做筆錄時</strong>，先弄清楚自己是被告、證人還是其他身分，見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>。</li>
-<li><strong>案件進入檢察官偵查</strong>後，流程見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。</li>
+<li><strong>案件進入檢察官偵查</strong>後，流程見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。</li>
 </ol>
 <p>暴力案件的整體辯護方向，可參考<a href="/criminal-defense/violence/" rel="noopener noreferrer">暴力犯罪辯護</a>；需要帶著通知書與紀錄當面討論，可到<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>或<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>。</p>
 <h2 id="s7">本文依據哪些官方法源？</h2>

@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","drug-possession-pure-weight-threshold-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","drug-possession-pure-weight-threshold-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","drug-possession-pure-weight-threshold-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","drug-possession-pure-weight-threshold-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -202,7 +202,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 47:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"被查獲後，哪些說法最容易誤判風險？"}]]}]
 48:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"常見問題有哪些？"}]]}]
 49:["$","li","s8",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"08"}],["$","a",null,{"href":"#s8","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"官方法規來源在哪裡？"}]]}]
-4c:T22e2,<h2 id="s1">一至四級毒品的持有門檻各是多少？</h2>
+4c:T22fb,<h2 id="s1">一至四級毒品的持有門檻各是多少？</h2>
 <p>《毒品危害防制條例》第2條依成癮性、濫用性及對社會危害性，把毒品分為第一級至第四級。持有行為的法律效果，不能只問「有幾公克」，還要先確認是哪一級毒品，以及鑑定書記載的<strong>純質淨重</strong>。</p>
 <p>依《毒品危害防制條例》第11條，主要門檻如下：</p>
 <table>
@@ -268,7 +268,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>「驗出成分就一定能算出純質淨重」</strong>：定性檢出與定量純度分析是不同問題，應以報告內容為準。</li>
 <li><strong>「剛好等於門檻不算超過」</strong>：法條寫的是「以上」，已包含門檻本數。</li>
 </ul>
-<p>若案件同時涉及施用、轉讓或販賣，建議先看<a href="/blog/drug-case-sentence-guide/" rel="noopener noreferrer">毒品案件持有、施用、轉讓與販賣的刑度差別</a>；若爭點是尿液檢驗與施用認定，可再讀<a href="/blog/drug-urine-test-positive-guide/" rel="noopener noreferrer">毒品尿液檢驗陽性怎麼辦</a>。需要依扣押物與鑑定書判斷防禦方向，可參考<a href="/criminal-defense/" rel="noopener noreferrer">刑事辯護服務</a>；服務地點見<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>。</p>
+<p>若案件同時涉及施用、轉讓或販賣，建議先看<a href="/blog/drug-source-confession-sentence-reduction-guide/" rel="noopener noreferrer">毒品案件持有、施用、轉讓與販賣的刑度差別</a>；若爭點是尿液檢驗與施用認定，可再讀<a href="/blog/drug-urine-test-positive-defense/" rel="noopener noreferrer">毒品尿液檢驗陽性怎麼辦</a>。需要依扣押物與鑑定書判斷防禦方向，可參考<a href="/criminal-defense/" rel="noopener noreferrer">刑事辯護服務</a>；服務地點見<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>。</p>
 <h2 id="s7">常見問題有哪些？</h2>
 <h3>持有第一級毒品未滿10公克就不犯罪嗎？</h3>
 <p>不是。依《毒品危害防制條例》第11條，持有第一級毒品本身已有刑責；純質淨重10公克以上，是進入該條較重法定刑的門檻。</p>

@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","minor-criminal-responsibility-age",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","minor-criminal-responsibility-age","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","minor-criminal-responsibility-age",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","minor-criminal-responsibility-age","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -200,7 +200,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 45:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 46:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"孩子接到通知，家長先確認哪幾件事？"}]
 47:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"少年時期的案件，會不會變成前科？"}]]}]
-4a:T251f,<p><strong>同一件事，孩子在幾歲時做的，法律的處理就不一樣。把年齡排成一條線來看：</strong></p>
+4a:T2524,<p><strong>同一件事，孩子在幾歲時做的，法律的處理就不一樣。把年齡排成一條線來看：</strong></p>
 <ol>
 <li><strong>未滿十二歲</strong>：不在《少年事件處理法》所稱「少年」的範圍內（第2條）。</li>
 <li><strong>十二歲以上、未滿十四歲</strong>：《中華民國刑法》第18條第1項規定行為不罰，但仍可能由少年法院處理（《少年事件處理法》第3條）。</li>
@@ -223,7 +223,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li>看年紀：案子送到少年法院後，孩子年滿二十歲，同樣應移送；</li>
 <li>看個案：不屬於上面兩種，但法院評估案情嚴重，再對照孩子的品行、性格與成長經歷，認為讓他接受刑事處分才合適，也可以決定移送。</li>
 </ul>
-<p>這些移送規定，對犯罪時未滿十四歲的人不適用。孩子若被移送檢察官，可參考<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼處理</a>與<a href="/process/indictment-received/" rel="noopener noreferrer">收到起訴書怎麼辦</a>。</p>
+<p>這些移送規定，對犯罪時未滿十四歲的人不適用。孩子若被移送檢察官，可參考<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼處理</a>與<a href="/process/indictment-received/" rel="noopener noreferrer">收到起訴書怎麼辦</a>。</p>
 <h2 id="s4">進入刑事程序後，未滿十八歲的刑度怎麼減？</h2>
 <table>
 <thead>

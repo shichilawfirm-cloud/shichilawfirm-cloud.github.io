@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","criminal-proceeds-confiscation-compensation-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","criminal-proceeds-confiscation-compensation-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","criminal-proceeds-confiscation-compensation-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","criminal-proceeds-confiscation-compensation-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -205,7 +205,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 4a:["$","li","s8",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"08"}],["$","a",null,{"href":"#s8","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"賠償會影響刑度嗎？又有哪些風險？"}]]}]
 4b:["$","li","s9",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"09"}],["$","a",null,{"href":"#s9","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"判決確定後，被害人如何聲請發還或給付？"}]]}]
 4c:["$","li","s10",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"10"}],["$","a",null,{"href":"#s10","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"犯罪所得發還被害人，要走哪一條路？"}]]}]
-50:T39d0,<p><strong>「未扣案」只表示原物尚未被查扣，不代表法院不能沒收；原物不能沒收或不宜執行時，仍可能追徵價額。犯罪所得已實際合法發還被害人的部分，不再宣告沒收或追徵；只簽和解、承諾付款或尚未付清，不能直接當成已發還。</strong></p>
+50:T39bc,<p><strong>「未扣案」只表示原物尚未被查扣，不代表法院不能沒收；原物不能沒收或不宜執行時，仍可能追徵價額。犯罪所得已實際合法發還被害人的部分，不再宣告沒收或追徵；只簽和解、承諾付款或尚未付清，不能直接當成已發還。</strong></p>
 <p>刑事案件進入偵查或審判後，被告常同時面對兩個問題：一邊要和被害人談賠償，一邊又收到檢察官聲請沒收或追徵。這兩條線會互相影響，法律效果卻不完全相同，最容易出錯的就是把「簽了和解」直接理解成「犯罪所得不用沒收」。</p>
 <h2 id="s1">未扣案之犯罪所得沒收是什麼意思？</h2>
 <p><strong>「未扣案」描述的是財物目前沒有被搜索或扣押的狀態，不是法院對犯罪所得成立與否的結論。</strong>檢察官仍須提出證據，法院也仍須認定該財物是否屬於犯罪所得、由誰取得及其範圍；不能只因起訴書寫「未扣案」就跳過這些證明。</p>
@@ -255,7 +255,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>比對尚未返還部分</strong>：把犯罪所得、實際合法發還及和解餘額分欄，不以和解總額直接代替犯罪所得。</li>
 <li><strong>向法院具體主張</strong>：提出和解書、匯款紀錄、收據及計算表，請求就已履行部分與剩餘範圍分別判斷。</li>
 </ol>
-<p>若財物尚在扣押中，扣押物能否先行返還是另一個程序問題，可參考<a href="/blog/seized-property-return-guide/" rel="noopener noreferrer">扣押物發還與暫時發還</a>。</p>
+<p>若財物尚在扣押中，扣押物能否先行返還是另一個程序問題，可參考<a href="/blog/police-search-phone-guide/" rel="noopener noreferrer">扣押物發還與暫時發還</a>。</p>
 <h2 id="s5">洗錢、詐欺案件的沒收有哪些特別規定？</h2>
 <p>《中華民國刑法》第38條之1第1項、第38條第2項都保留「有特別規定者，依其規定」。洗錢與詐欺案件正是常見的特別規定領域，沒收範圍可能比一般犯罪所得更廣：</p>
 <table>
@@ -301,7 +301,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <p>依<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;flno=38-2" rel="noopener noreferrer">《中華民國刑法》第38條之2</a>，犯罪所得及追徵的範圍與價額認定顯有困難時，法院得以估算認定；如宣告沒收或追徵有過苛之虞、欠缺刑法上重要性、犯罪所得價值低微，或為維持受宣告人生活條件所必要，得不宣告或酌減。</p>
 <p>這些是法院依個案判斷的調節規定，不保證免除或減少沒收、追徵。只主張生活困難並不足夠；仍應提出收入、扶養、財產、醫療及實際所得等資料，說明本案為何有過苛之虞，或涉及維持生活條件所必要的財產。</p>
 <h2 id="s8">賠償會影響刑度嗎？又有哪些風險？</h2>
-<p>和解與實際賠償可能作為犯罪後態度、損害填補等量刑資料；特定犯罪是否有法定減刑，還須逐條檢查要件。想了解詐欺案件的差異，可閱讀<a href="/blog/fraud-sentence-reduction-restitution/" rel="noopener noreferrer">詐欺和解、自白與減刑</a>。付款並不保證減刑，更不等於法院必然排除沒收。</p>
+<p>和解與實際賠償可能作為犯罪後態度、損害填補等量刑資料；特定犯罪是否有法定減刑，還須逐條檢查要件。想了解詐欺案件的差異，可閱讀<a href="/blog/fraud-mule-sentence/" rel="noopener noreferrer">詐欺和解、自白與減刑</a>。付款並不保證減刑，更不等於法院必然排除沒收。</p>
 <p>常見風險包括：只簽和解卻未履行、用現金付款但沒有收據、把親友代付誤寫成犯罪所得返還，以及同一筆款項在不同程序中說法不一致。若案件有多名被害人或共犯，還要確認付款究竟對應哪一筆損害與哪一人的所得，避免日後無法勾稽。</p>
 <h2 id="s9">判決確定後，被害人如何聲請發還或給付？</h2>
 <p>依<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&amp;flno=473" rel="noopener noreferrer">《刑事訴訟法》第473條</a>，沒收物或追徵財產於裁判確定後一年內，權利人得聲請發還；因犯罪而得行使債權請求權且已取得執行名義的人，得聲請給付。除應破毀或廢棄者外，檢察官應發還或給付；財產已變價者，應給與變價所得的價金。</p>

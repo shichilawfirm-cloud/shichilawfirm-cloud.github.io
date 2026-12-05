@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","investment-scam-helper-liability",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","investment-scam-helper-liability","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","investment-scam-helper-liability",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","investment-scam-helper-liability","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -201,7 +201,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 46:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 47:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"檢察官會拿哪些對話與金流，比對你到底知道多少？"}]
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"接到警察電話之後：先停手、排時間軸，不要找其他人對口供"}]]}]
-4b:T1f91,<p>朋友說他在做一個穩賺的投資，請你幫忙代收幾筆款項再轉給他；或者你覺得報酬不錯，把親戚也拉進那個投資群組。幾個月後群組解散、人聯絡不上，你接到警察的電話，請你到案說明。你心裡只有一個疑問：我又沒騙人，為什麼是我？</p>
+4b:T1f96,<p>朋友說他在做一個穩賺的投資，請你幫忙代收幾筆款項再轉給他；或者你覺得報酬不錯，把親戚也拉進那個投資群組。幾個月後群組解散、人聯絡不上，你接到警察的電話，請你到案說明。你心裡只有一個疑問：我又沒騙人，為什麼是我？</p>
 <p><strong>如果那其實是詐騙，你可能被檢察官問到共同正犯或幫助犯。</strong>最大的爭點通常不是你有沒有動手，而是你當時知不知道、能不能預見。</p>
 <h2 id="s1">你沒講過一句騙人的話，為什麼代收款、轉帳也會被查？</h2>
 <p>詐欺罪的條文是《中華民國刑法》第339條第1項：意圖為自己或第三人不法之所有，以詐術使人將本人或第三人之物交付者，處不超過五年的有期徒刑，或拘役，也可以單科或併科罰金（上限五十萬元）。未遂也罰。</p>
@@ -279,7 +279,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>整理時間軸</strong>：什麼時候認識、對方怎麼說、你做了什麼、錢往哪裡去。</li>
 <li><strong>保存證據</strong>：對話紀錄、轉帳明細、你自己的投資紀錄、對方給你的資料。</li>
 <li><strong>不要私下聯絡其他參與者統一說法</strong>：這可能讓你的陳述被質疑。</li>
-<li><strong>到案前先了解程序</strong>：見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>與<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。</li>
+<li><strong>到案前先了解程序</strong>：見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>與<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。</li>
 </ol>
 <p>不論在台中或嘉義，都以通知書、傳票上記載的警察機關或地檢署為準，先看自己是被告、證人還是其他身分。身分不同，答覆的方式和準備也不一樣。如果你自己也是被害人，可同時了解<a href="/blog/recover-scammed-money/" rel="noopener noreferrer">被詐騙怎麼求償</a>。</p>
 <h2 id="s7">本文依據哪些官方法源？</h2>

@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","fraud-mule-sentence",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","fraud-mule-sentence","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","fraud-mule-sentence",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","fraud-mule-sentence","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -213,7 +213,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 52:["$","li","s15",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"15"}],["$","a",null,{"href":"#s15","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"《中華民國刑法》第59條可以保證酌減嗎？"}]]}]
 53:["$","li","s16",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"16"}],["$","a",null,{"href":"#s16","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"詐欺車手初犯，可以爭取緩刑嗎？"}]]}]
 54:["$","li","s17",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"17"}],["$","a",null,{"href":"#s17","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"被當成詐欺車手後，現在應先做哪六件事？"}]]}]
-57:T5e2c,<p><strong>詐欺車手判多久沒有固定答案。</strong>要先確認成立哪些罪、被害金額與犯罪日期，再看角色、被害人數、犯罪所得，以及是否符合自首、自白、和解和緩刑的法定條件。</p>
+57:T5e31,<p><strong>詐欺車手判多久沒有固定答案。</strong>要先確認成立哪些罪、被害金額與犯罪日期，再看角色、被害人數、犯罪所得，以及是否符合自首、自白、和解和緩刑的法定條件。</p>
 <p>如果你已收到警局通知、地檢署傳票或起訴書，而不是只想查刑度，應先依目前程序整理資料；可從<a href="/criminal-defense/fraud/" rel="noopener noreferrer">台中詐欺律師處理重點</a>確認警詢、羈押、證據與和解的先後順序。</p>
 <h2 id="s1">詐欺車手判多久，為什麼不能只看一個刑度？</h2>
 <p>「車手」是對取款、領款、面交或轉交贓款角色的通稱，不是《中華民國刑法》中的單一罪名。檢察官可能依具體證據主張加重詐欺、洗錢、參與犯罪組織或其他犯罪；法院還要判斷各行為是共同正犯或幫助犯、涉及多少被害人與行為，以及罪與罪之間如何處理。</p>
@@ -424,7 +424,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>保留完整手機與對話</strong>：保留求職廣告、通訊軟體、群組、定位、通聯、交通與匯款資料，不要刪除、重設或只留下有利片段。</li>
 <li><strong>依日期整理任務時間軸</strong>：列出何時接觸工作、誰下指令、去哪裡、拿什麼、交給誰、實收多少報酬；不確定就明確標記。</li>
 <li><strong>區分事實與猜測</strong>：自己親眼所見、他人告知與事後推測要分開，不要為了回答快速而補猜集團成員身分或款項來源。</li>
-<li><strong>確認查獲時間與程序身分</strong>：這會影響自首或自白的判斷。收到警局通知書可先看<a href="/process/police-notice/" rel="noopener noreferrer">警詢前準備與權利</a>，收到地檢署傳票則看<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">偵查庭流程</a>。</li>
+<li><strong>確認查獲時間與程序身分</strong>：這會影響自首或自白的判斷。收到警局通知書可先看<a href="/process/police-notice/" rel="noopener noreferrer">警詢前準備與權利</a>，收到地檢署傳票則看<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">偵查庭流程</a>。</li>
 <li><strong>盤點被害人、所得與賠償能力</strong>：把實際取得報酬、保管款項、已扣押物及可履行和解的金額分開，不要用不實數字換取表面上的協議。</li>
 <li><strong>逐罪決定陳述策略</strong>：先核對加重詐欺、洗錢與組織犯罪的證據，再判斷是否爭執犯罪故意、參與範圍，或依法主張自首、自白、和解與繳回所得。</li>
 </ol>

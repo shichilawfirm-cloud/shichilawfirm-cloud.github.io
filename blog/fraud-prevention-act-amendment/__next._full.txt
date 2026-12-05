@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","fraud-prevention-act-amendment",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","fraud-prevention-act-amendment","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","fraud-prevention-act-amendment",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","fraud-prevention-act-amendment","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -202,7 +202,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 47:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"沒收與假釋，有什麼特別規定？"}]]}]
 48:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"行為在修法前，要適用新法還是舊法？"}]]}]
 49:["$","li","s8",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"08"}],["$","a",null,{"href":"#s8","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"在台中或嘉義被以詐欺案件通知，先做什麼？"}]]}]
-4c:T2eaa,<p><strong>詐欺犯罪危害防制條例在2026年1月21日修正公布了第43條、第44條、第46條、第47條、第50條等條文。</strong>以下依現行條文整理對被告影響最大的幾件事：金額加重的門檻、減刑的條件、量刑時會被審酌的事項，以及假釋的限制。行為時間在修正之前的案件，要另外比較新舊法。</p>
+4c:T2e99,<p><strong>詐欺犯罪危害防制條例在2026年1月21日修正公布了第43條、第44條、第46條、第47條、第50條等條文。</strong>以下依現行條文整理對被告影響最大的幾件事：金額加重的門檻、減刑的條件、量刑時會被審酌的事項，以及假釋的限制。行為時間在修正之前的案件，要另外比較新舊法。</p>
 <h2 id="s1">這部條例適用於哪些案件？</h2>
 <p>《詐欺犯罪危害防制條例》第2條第1款把「詐欺犯罪」定義為三類：</p>
 <ol>
@@ -280,7 +280,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>要付清的是和解或調解的「全部金額」</strong>：只付一部分不符合條文文字。分期給付的和解，能否在六個月內履行完畢，簽訂前就要評估。</li>
 <li><strong>條文用「得」</strong>：符合要件後是否減輕、減多少，由法院裁量。</li>
 </ul>
-<p>不符合上述要件時，認罪與部分賠償仍可能作為《中華民國刑法》第57條的量刑資料，但效果不同。詳細說明見<a href="/blog/fraud-sentence-reduction-restitution/" rel="noopener noreferrer">詐欺案件減刑與返還所得</a>。</p>
+<p>不符合上述要件時，認罪與部分賠償仍可能作為《中華民國刑法》第57條的量刑資料，但效果不同。詳細說明見<a href="/blog/fraud-mule-sentence/" rel="noopener noreferrer">詐欺案件減刑與返還所得</a>。</p>
 <h2 id="s5">還沒賠償之前，法院量刑會特別看什麼？</h2>
 <p>現行《詐欺犯罪危害防制條例》第50條第2項規定，犯罪行為人在賠償被害人全部損害或付清和解金額之前，法院尤應注意有無下列事項，作為科刑輕重的標準：</p>
 <ul>

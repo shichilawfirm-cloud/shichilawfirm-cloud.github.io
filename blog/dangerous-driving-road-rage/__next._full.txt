@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","dangerous-driving-road-rage",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","dangerous-driving-road-rage","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","dangerous-driving-road-rage",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","dangerous-driving-road-rage","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -199,7 +199,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 44:["$","li",null,{"children":["$","$L10",null,{"href":"/process/taichung-criminal-lawyer/","prefetch":false,"className":"hover:text-[#e3c98a]","children":"台中刑事律師推薦怎麼選"}]}]
 45:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 46:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"收到通知書後，行車紀錄器與筆錄要怎麼準備？"}]
-49:T20da,<p>被指控逼車、擋車的人，最常聽到身邊的人這樣安慰。這三句話，都不完全對：</p>
+49:T20df,<p>被指控逼車、擋車的人，最常聽到身邊的人這樣安慰。這三句話，都不完全對：</p>
 <ol>
 <li><strong>「沒撞到就沒事。」</strong>其實：任意以迫近、驟然變換車道等方式迫使他車讓道，本身就可依《道路交通管理處罰條例》第43條第1項第3款處罰，不必等到撞上。</li>
 <li><strong>「騎機車不算逼車。」</strong>其實：依同條例第3條第8款的用詞定義，「汽車」包括機車，騎機車逼車、擋車也可能適用第43條。</li>
@@ -260,7 +260,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>不要再聯絡對方</strong>：不要私下追問、道歉或威脅，避免產生新的爭議。</li>
 <li><strong>看通知書寫的身分與罪名</strong>：確認是被害人、被告，還是證人。</li>
 <li><strong>做筆錄前先準備</strong>：見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>。</li>
-<li><strong>被告以後的流程</strong>：見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</li>
+<li><strong>被告以後的流程</strong>：見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</li>
 </ol>
 <p>不論事情發生在台中或嘉義，通常由事發地的警察機關通知到場製作筆錄，涉及刑事案件則移送地檢署；一律以通知書、傳票或裁判書上記載的承辦機關為準。如果衝突中有人受傷，傷害與衝突案件的一般說明見<a href="/criminal-defense/violence/" rel="noopener noreferrer">暴力犯罪辯護</a>。</p>
 <h2 id="s6">本文依據哪些官方法源？</h2>

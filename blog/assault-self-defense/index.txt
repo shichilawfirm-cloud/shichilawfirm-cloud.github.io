@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","assault-self-defense",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","assault-self-defense","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","assault-self-defense",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","assault-self-defense","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -205,7 +205,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 4a:["$","li","s8",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"08"}],["$","a",null,{"href":"#s8","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"傷害案件的告訴期間與撤回，要注意什麼？"}]]}]
 4b:["$","li","s9",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"09"}],["$","a",null,{"href":"#s9","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"主張正當防衛，要準備哪些證據？"}]]}]
 4c:["$","li","s10",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"10"}],["$","a",null,{"href":"#s10","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"在台中或嘉義發生衝突，後續程序是什麼？"}]]}]
-4f:T25be,<p><strong>被打還手，不當然等於正當防衛。</strong>法律只容許對「直接迫近、正在進行或尚未結束」的不法侵害採取必要的防衛手段；侵害已經結束才還手是報復，手段明顯超過必要程度則是防衛過當，仍然成立犯罪。</p>
+4f:T25c3,<p><strong>被打還手，不當然等於正當防衛。</strong>法律只容許對「直接迫近、正在進行或尚未結束」的不法侵害採取必要的防衛手段；侵害已經結束才還手是報復，手段明顯超過必要程度則是防衛過當，仍然成立犯罪。</p>
 <h2 id="s1">發生肢體衝突後，現在先做哪五件事？</h2>
 <ol>
 <li><strong>先就醫並取得診斷證明</strong>：傷勢紀錄的時間越接近事發越好，自己與對方的傷勢位置都是判斷攻防順序的資料。</li>
@@ -283,7 +283,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 </ol>
 <p>在警詢或偵查中陳述時，把過程按時間說清楚：對方做了什麼、你當時能不能離開、你出手的目的與方式、對方何時停止、你何時停止。準備警詢可參考<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>。</p>
 <h2 id="s10">在台中或嘉義發生衝突，後續程序是什麼？</h2>
-<p>傷害案件通常由事發地的警察機關受理後移送地檢署，檢察官可能安排調解或直接偵查。收到傳票時的準備見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</p>
+<p>傷害案件通常由事發地的警察機關受理後移送地檢署，檢察官可能安排調解或直接偵查。收到傳票時的準備見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</p>
 <p>事務所對這類案件的說明見<a href="/criminal-defense/violence/" rel="noopener noreferrer">傷害與暴力案件</a>，服務地點見<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>，作者經歷見<a href="/lawyers/zhang-rong-cheng/" rel="noopener noreferrer">張榮成律師</a>。</p>
 <h2 id="s11">本文依據哪些官方法源？</h2>
 <p>本文引用的法源：</p>

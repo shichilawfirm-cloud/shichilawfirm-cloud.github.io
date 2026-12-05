@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","abandonment-crime-family",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","abandonment-crime-family","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","abandonment-crime-family",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","abandonment-crime-family","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -200,7 +200,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 45:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 46:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"對方曾傷害你或長期不養你：第294條之1的四種不罰情形"}]
 47:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"被指控遺棄，到警局或地檢署之前要整理什麼？"}]]}]
-4a:T2d9a,<p><strong>先記三個數字，就能看出遺棄罪的輕重：</strong></p>
+4a:T2d9f,<p><strong>先記三個數字，就能看出遺棄罪的輕重：</strong></p>
 <table>
 <thead>
 <tr>
@@ -303,7 +303,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>不要自己丟包後再補救</strong>：有人遭遇緊急危險時，先通報相關機關或送醫，不要拖延。</li>
 <li><strong>收到通知書就依通知到場</strong>，做筆錄前先弄清楚被通知的身分，見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>。</li>
 </ol>
-<p>之後的流程見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>與<a href="/process/indictment-received/" rel="noopener noreferrer">收到起訴書怎麼辦</a>。人在台中或嘉義的，可以帶著整理好的時間線到<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>或<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>討論。</p>
+<p>之後的流程見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>與<a href="/process/indictment-received/" rel="noopener noreferrer">收到起訴書怎麼辦</a>。人在台中或嘉義的，可以帶著整理好的時間線到<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>或<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>討論。</p>
 <p>如果你是擔心家人被遺棄，可以先保存事證並向主管機關或警察機關通報。</p>
 <h2 id="s7">本文依據哪些官方法源？</h2>
 <p>本文引用的法源：</p>

@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","selling-counterfeit-goods-penalty",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","selling-counterfeit-goods-penalty","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","selling-counterfeit-goods-penalty",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","selling-counterfeit-goods-penalty","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -201,7 +201,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 46:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 47:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"庫存、吊牌會被沒收嗎？商標權人可以請求哪些賠償？"}]
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"商標法沒有告訴乃論，和解還能處理什麼？"}]]}]
-4b:T289b,<p>被指控賣仿冒品的賣家，最常先冒出這三個想法。每一個都只對了一半：</p>
+4b:T28a0,<p>被指控賣仿冒品的賣家，最常先冒出這三個想法。每一個都只對了一半：</p>
 <ol>
 <li><strong>「我不知道是假貨，所以一定沒事。」</strong>其實現行條文處罰的是「明知」，你知不知道要由檢察官與法院依個案認定；而且民事賠償以故意或過失為要件，刑事不成立，不代表民事就不必負責。</li>
 <li><strong>「我還沒賣出去，不算。」</strong>其實現行第97條也處罰意圖販賣而持有、陳列，透過網路刊登也一樣。</li>
@@ -217,7 +217,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>記下通知內容</strong>：是律師函、警察通知、檢察官傳票還是法院文件，各自處理方式不同。</li>
 <li><strong>不要在對話裡直接承認或否認所有事情</strong>，先確認自己賣過的是哪些、被主張的是哪些。</li>
 </ol>
-<p>到場前的準備，可參考<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>與<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</p>
+<p>到場前的準備，可參考<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>與<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</p>
 <h2 id="s2">賣家被追究的，多半是現行商標法第97條</h2>
 <p>商標法的刑罰分成「使用」與「販賣」兩層。</p>
 <p>現行《商標法》第95條管的是「使用」。前提是沒有取得商標權人或團體商標權人的同意，又是為了行銷目的而用；一旦落入下表三種組合之一，就可能處不超過三年的有期徒刑，或拘役，也可以單科或併科罰金（上限新臺幣二十萬元）：</p>

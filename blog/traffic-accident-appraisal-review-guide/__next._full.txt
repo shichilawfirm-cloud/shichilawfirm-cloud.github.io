@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","traffic-accident-appraisal-review-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","traffic-accident-appraisal-review-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","traffic-accident-appraisal-review-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","traffic-accident-appraisal-review-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -205,7 +205,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 4a:["$","li","s10",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"10"}],["$","a",null,{"href":"#s10","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"申請覆議前，最常見的風險有哪些？"}]]}]
 4b:["$","li","s11",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"11"}],["$","a",null,{"href":"#s11","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"車禍覆議送件前，可以照什麼順序準備？"}]]}]
 4c:["$","li","s12",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"12"}],["$","a",null,{"href":"#s12","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"常見問題"}]]}]
-4f:T34b0,<h2 id="s1">初判表、鑑定意見與覆議意見有什麼不同？</h2>
+4f:T34b5,<h2 id="s1">初判表、鑑定意見與覆議意見有什麼不同？</h2>
 <p>先確認手上文件的名稱，因為三種資料的作成機關、用途與後續程序不同：</p>
 <table>
 <thead>
@@ -355,7 +355,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>誤認可以反覆覆議</strong>：第一次聲請未完整整理理由，事後才發現不能申請第二次。</li>
 <li><strong>把主次因直接當比例</strong>：未閱讀覆議意見的分析內容，就自行換算賠償比例。</li>
 </ol>
-<p>如果還在警方處理階段，可先看<a href="/blog/car-accident-first-steps/" rel="noopener noreferrer">車禍過失傷害被告流程</a>與<a href="/criminal-defense/traffic-injury/" rel="noopener noreferrer">車禍過失傷害辯護服務</a>；已收到地檢署傳票，可參考<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">偵查庭流程與準備</a>。</p>
+<p>如果還在警方處理階段，可先看<a href="/blog/car-accident-first-steps/" rel="noopener noreferrer">車禍過失傷害被告流程</a>與<a href="/criminal-defense/traffic-injury/" rel="noopener noreferrer">車禍過失傷害辯護服務</a>；已收到地檢署傳票，可參考<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">偵查庭流程與準備</a>。</p>
 <h2 id="s11">車禍覆議送件前，可以照什麼順序準備？</h2>
 <ol>
 <li>確認手上是初判表、鑑定意見書或覆議意見書。</li>

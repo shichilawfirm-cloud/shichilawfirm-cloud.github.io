@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","computer-account-hacking-crime",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","computer-account-hacking-crime","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","computer-account-hacking-crime",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","computer-account-hacking-crime","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -202,7 +202,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 47:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"告訴有六個月期限，從對方知道是誰做的開始算"}]
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"被指控登入或刪資料，做筆錄前先整理這五件事"}]]}]
 49:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"帳號被別人登入的一方，先保存哪些紀錄？"}]]}]
-4c:T231a,<p>分手後，你還記得對方社群或雲端的密碼，忍不住登入看了訊息；或是一時氣憤，把對方放在共用帳號裡的檔案刪掉。幾週後，你接到警察機關的通知，說對方提出告訴。</p>
+4c:T231f,<p>分手後，你還記得對方社群或雲端的密碼，忍不住登入看了訊息；或是一時氣憤，把對方放在共用帳號裡的檔案刪掉。幾週後，你接到警察機關的通知，說對方提出告訴。</p>
 <p><strong>用別人的帳號密碼登入、刪掉別人電腦或雲端的資料，都可能構成刑法的妨害電腦使用罪。</strong>這幾條罪中，登入、刪資料與干擾系統三種基本類型屬於告訴乃論，和解、撤回告訴會直接影響案件走向。</p>
 <h2 id="s1">「我知道密碼」為什麼不等於可以登入？</h2>
 <p>《中華民國刑法》第358條處罰的是「無故」入侵。「無故」是指沒有正當理由。法條沒有列舉哪些情形算有正當理由，所以實務上會看整體情況，例如：</p>
@@ -265,7 +265,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>不要自行刪除手機或電腦中的紀錄</strong>。</li>
 <li><strong>考慮和解</strong>：要賠償什麼、怎麼溝通，先想好再進行。</li>
 </ol>
-<p>通常由受理報案的警察機關通知到場，再移送檢察署；人在台中或嘉義也一樣，要到哪個機關、何時到場，以通知書或傳票記載的承辦機關為準。做筆錄前的準備見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；已經收到傳票的，見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。若同時涉及恐嚇或威脅訊息，可看<a href="/blog/intimidation-threat-message-guide/" rel="noopener noreferrer">恐嚇訊息怎麼辦</a>。</p>
+<p>通常由受理報案的警察機關通知到場，再移送檢察署；人在台中或嘉義也一樣，要到哪個機關、何時到場，以通知書或傳票記載的承辦機關為準。做筆錄前的準備見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；已經收到傳票的，見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。若同時涉及恐嚇或威脅訊息，可看<a href="/blog/intimidation-threat-message-guide/" rel="noopener noreferrer">恐嚇訊息怎麼辦</a>。</p>
 <h2 id="s7">帳號被別人登入的一方，先保存哪些紀錄？</h2>
 <p>如果你是被害人，也請先把畫面截圖、登入通知、異常登入的時間與裝置資訊保存下來，並盡快更換密碼，這些都能幫助說明事情的經過。別忘了六個月的告訴期間，是從你知悉犯人時起算。</p>
 <h2 id="s8">本文依據哪些官方法源？</h2>

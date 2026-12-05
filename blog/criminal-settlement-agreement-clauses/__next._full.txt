@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","criminal-settlement-agreement-clauses",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","criminal-settlement-agreement-clauses","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","criminal-settlement-agreement-clauses",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","criminal-settlement-agreement-clauses","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -202,7 +202,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 47:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"對方簽了卻不付：違約金與三種取得執行名義的方式"}]
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"經法院核定的調解，和私下和解差在哪？"}]]}]
 49:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"簽名前最後三項確認"}]]}]
-4c:T2c67,<p>雙方終於談出一個賠償數字，對方說「那就簽和解書吧」。桌上可能只有一張寫著「雙方和解，互不追究」的紙，或是一份從網路找來的範本。你準備簽名，卻不確定這張紙能保障什麼。</p>
+4c:T2c6a,<p>雙方終於談出一個賠償數字，對方說「那就簽和解書吧」。桌上可能只有一張寫著「雙方和解，互不追究」的紙，或是一份從網路找來的範本。你準備簽名，卻不確定這張紙能保障什麼。</p>
 <p><strong>刑事案件的和解書，至少要寫清楚三件事：錢怎麼付、告訴什麼時候撤回、沒有照約定做時怎麼辦。</strong>和解不是寫「雙方已和解」就算完成，內容寫得越模糊，越容易日後再起爭執。</p>
 <p>每一件案件的罪名、金額與風險都不同，條款文字應依個案擬定。</p>
 <h2 id="s1">簽之前先問：這個罪名是不是告訴乃論？</h2>
@@ -295,7 +295,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <td>向被害人支付相當數額的損害賠償等條件，可為民事強制執行名義</td>
 </tr>
 </tbody></table>
-<p>調解要經法院核定才有上面的效力；緩起訴或緩刑的附帶條件，則由檢察官或法院依個案決定，不是雙方約定就會發生。依《刑事訴訟法》第253條之2第2項，檢察官命被告向被害人支付損害賠償等事項，應得被告同意。緩起訴與緩刑的意義，可參考<a href="/blog/probation-what-it-means/" rel="noopener noreferrer">緩刑與緩起訴</a>。</p>
+<p>調解要經法院核定才有上面的效力；緩起訴或緩刑的附帶條件，則由檢察官或法院依個案決定，不是雙方約定就會發生。依《刑事訴訟法》第253條之2第2項，檢察官命被告向被害人支付損害賠償等事項，應得被告同意。緩起訴與緩刑的意義，可參考<a href="/blog/probation-revocation-guide/" rel="noopener noreferrer">緩刑與緩起訴</a>。</p>
 <h2 id="s6">經法院核定的調解，和私下和解差在哪？</h2>
 <p>《鄉鎮市調解條例》第27條規定，調解經法院核定後，當事人就該事件不得再行起訴、告訴或自訴。經法院核定的民事調解，與民事確定判決有同一的效力；經法院核定的刑事調解，以給付金錢或其他代替物或有價證券的一定數量為標的者，調解書得為執行名義。</p>
 <p>同條例第28條第2項另規定，告訴乃論的刑事事件，在偵查中或第一審法院辯論終結前調解成立，並在調解書上記載當事人同意撤回的意旨，經法院核定者，視為於調解成立時撤回告訴或自訴。</p>

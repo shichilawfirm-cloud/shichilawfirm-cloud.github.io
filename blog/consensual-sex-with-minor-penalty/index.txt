@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","consensual-sex-with-minor-penalty",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","consensual-sex-with-minor-penalty","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","consensual-sex-with-minor-penalty",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","consensual-sex-with-minor-penalty","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -202,7 +202,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 47:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"收到通知的一方，先確認條號與對方當時的年齡"}]
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"孩子是被害人時，家長可以先做的四件事"}]]}]
 49:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"對方滿十六歲以後：還要留意第228條"}]]}]
-4c:T2354,<p><strong>先說結論：刑法對未滿十六歲的人有特別保護，第227條並沒有把「對方同意」寫成不罰的條件。</strong>所以「雙方都願意」不會讓行為因此合法。行為人本身的年齡，則會影響刑度與是否須告訴乃論。接下來要看的條文，取決於你是哪一種處境：</p>
+4c:T2359,<p><strong>先說結論：刑法對未滿十六歲的人有特別保護，第227條並沒有把「對方同意」寫成不罰的條件。</strong>所以「雙方都願意」不會讓行為因此合法。行為人本身的年齡，則會影響刑度與是否須告訴乃論。接下來要看的條文，取決於你是哪一種處境：</p>
 <table>
 <thead>
 <tr>
@@ -290,7 +290,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>保存雙方的訊息、通話與相處紀錄</strong>，不要刪除或修改；</li>
 <li><strong>不要私下聯絡對方或其家人施壓</strong>，也不要請對方改變說法；</li>
 <li><strong>做筆錄前先準備</strong>，見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；</li>
-<li><strong>收到地檢署傳票</strong>，見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票偵查庭怎麼處理</a>；</li>
+<li><strong>收到地檢署傳票</strong>，見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票偵查庭怎麼處理</a>；</li>
 <li><strong>若案件已被起訴</strong>，見<a href="/process/indictment-received/" rel="noopener noreferrer">收到起訴書怎麼辦</a>。</li>
 </ol>
 <p>不論在台中或嘉義，通常由警察機關或地檢署依通知書、傳票通知到場，承辦機關以通知書或裁判書的記載為準。當事人若是未滿十八歲，程序可能與成年人不同，同樣以通知書記載的機關與程序為準。</p>

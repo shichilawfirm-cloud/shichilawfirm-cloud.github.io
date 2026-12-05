@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","sex-offense-defendant-investigation-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","sex-offense-defendant-investigation-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","sex-offense-defendant-investigation-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","sex-offense-defendant-investigation-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -208,7 +208,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 4d:["$","li","s11",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"11"}],["$","a",null,{"href":"#s11","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"談和解前必須守住的界線：被害人可以拒絕，任何一方都不能施壓"}]]}]
 4e:["$","li","s12",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"12"}],["$","a",null,{"href":"#s12","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"對方說法不實，可以立刻提告誣告嗎？"}]]}]
 4f:["$","li","s13",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"13"}],["$","a",null,{"href":"#s13","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"律師在偵查階段可以協助什麼？"}]]}]
-52:T44b5,<p><strong>收到妨害性自主案件通知後，先確認涉嫌罪名與程序身分，完整保留對話、通聯、定位及消費紀錄，再依客觀時間軸準備陳述。不要刪改資料、私下施壓對方，或只憑驗傷與事後互動判斷結果。</strong></p>
+52:T44bd,<p><strong>收到妨害性自主案件通知後，先確認涉嫌罪名與程序身分，完整保留對話、通聯、定位及消費紀錄，再依客觀時間軸準備陳述。不要刪改資料、私下施壓對方，或只憑驗傷與事後互動判斷結果。</strong></p>
 <h2 id="s1">收到警局或地檢署通知，第一步要做什麼？</h2>
 <p>先看清楚通知上的機關、案號、到案時間、案由及身分。通知寫「被告」「犯罪嫌疑人」或「證人」，權利與作答風險並不相同；若只寫「妨害性自主」，也還要確認警方或檢察官目前調查的是哪一項具體行為。</p>
 <p>接著整理自己確實記得的事，不要急著猜測對方說了什麼。可以先列出：</p>
@@ -218,7 +218,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li>對話、通話、定位、叫車、門禁或監視器可能存在的位置；</li>
 <li>哪些內容是自己親身經歷，哪些只是他人轉述或事後推測。</li>
 </ol>
-<p>如需準備第一次到案，可先看<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>及<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</p>
+<p>如需準備第一次到案，可先看<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>及<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</p>
 <h2 id="s2">妨害性自主案件主要在查什麼？</h2>
 <p>不同罪名的成立條件不同，不能把所有案件都簡化成「有沒有發生性行為」。</p>
 <p>《中華民國刑法》第221條規定，以強暴、脅迫、恐嚇、催眠術或其他違反意願的方法而為性交，可能成立強制性交罪；《中華民國刑法》第224條處理以相同方法所為的猥褻行為。《中華民國刑法》第225條則著重於行為人是否利用他人因精神、身體障礙、心智缺陷或其他相類情形，處於不能或不知抗拒的狀態。</p>
@@ -317,7 +317,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <p>性騷擾防治法另有申訴與調解程序。依該法第21條第5項，申訴案件在作成調查結果之決定前調解成立，調解書載有同意撤回申訴、告訴等意旨，經法院核定後，已提起的申訴與刑事告訴均視為撤回。</p>
 <h2 id="s10">不是告訴乃論：和解只在刑法第57條量刑時被審酌</h2>
 <p>案件不會因為和解就結束。《中華民國刑法》第57條規定，科刑時以行為人的責任為基礎，審酌一切情狀，其中第十款是「犯罪後之態度」。賠償、道歉與和解，可能被放在這個項目裡觀察。</p>
-<p>這只是量刑時可能被審酌的事項之一，條文也同時要求審酌犯罪的手段、所生的危險或損害、行為人與被害人的關係等。能不能影響、影響多大，由法院依個案決定。和解不會改變法院依證據認定事實。緩刑與緩起訴的基本概念，見<a href="/blog/probation-what-it-means/" rel="noopener noreferrer">緩刑與緩起訴是什麼</a>。</p>
+<p>這只是量刑時可能被審酌的事項之一，條文也同時要求審酌犯罪的手段、所生的危險或損害、行為人與被害人的關係等。能不能影響、影響多大，由法院依個案決定。和解不會改變法院依證據認定事實。緩刑與緩起訴的基本概念，見<a href="/blog/probation-revocation-guide/" rel="noopener noreferrer">緩刑與緩起訴是什麼</a>。</p>
 <h2 id="s11">談和解前必須守住的界線：被害人可以拒絕，任何一方都不能施壓</h2>
 <ul>
 <li><strong>被害人沒有和解的義務</strong>：要不要談、何時談、條件為何，都由被害人決定，也可以拒絕而不必說明理由；</li>

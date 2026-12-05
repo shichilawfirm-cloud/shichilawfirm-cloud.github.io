@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","breath-test-refusal-dui-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","breath-test-refusal-dui-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","breath-test-refusal-dui-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","breath-test-refusal-dui-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -208,7 +208,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 4d:["$","li","s12",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"12"}],["$","a",null,{"href":"#s12","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"以前酒駕過，再犯會怎樣？"}]]}]
 4e:["$","li","s13",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"13"}],["$","a",null,{"href":"#s13","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"被查獲之後，自己可以先做哪些事？"}]]}]
 4f:["$","li","s14",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"14"}],["$","a",null,{"href":"#s14","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"台中或嘉義的拒測案件，可以怎麼準備諮詢？"}]]}]
-54:T6708,<p><strong>初次拒絕酒測會罰18萬元、吊銷駕照、移置保管車輛並吊扣車牌2年。拒測本身是行政違規，不會只因拒測就被判刑；但若另有證據證明不能安全駕駛，仍可能成立《中華民國刑法》第185條之3的刑事酒駕。</strong></p>
+54:T6710,<p><strong>初次拒絕酒測會罰18萬元、吊銷駕照、移置保管車輛並吊扣車牌2年。拒測本身是行政違規，不會只因拒測就被判刑；但若另有證據證明不能安全駕駛，仍可能成立《中華民國刑法》第185條之3的刑事酒駕。</strong></p>
 <h2 id="s1">第一次拒絕酒測，會立即面臨哪些後果？</h2>
 <p>路邊攔檢時，有人以為「不吹就沒有數字，最多繳一張罰單」。實際上，拒測本身有一組獨立且很重的行政處罰，刑事責任則另看其他證據，兩條程序可能同時進行。</p>
 <p>依2026年10月31日施行的《道路交通管理處罰條例》第35條第4項，汽機車駕駛人初次拒絕酒精濃度測試，主要後果如下：</p>
@@ -292,7 +292,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 </tr>
 </tbody></table>
 <p>《中華民國刑法》第185條之3第1項的酒駕法定刑為三年以下有期徒刑，得併科30萬元以下罰金；因而致人於死或重傷者，現行同條第3項另有更重的刑度。毒駕則由同條第2項另行規定，不與酒駕混算。</p>
-<p>所以，拒絕吐氣只會讓警方少一項吐氣數值，不會讓其他證據消失。若現場錄影顯示駕駛蛇行、步態明顯不穩、語無倫次，或另有合法取得的血液檢測，檢察官仍可能依《中華民國刑法》第185條之3偵辦。刑事門檻與可能結果可再看<a href="/blog/drunk-driving-first-offense-guide/" rel="noopener noreferrer">第一次酒駕的刑責與處理</a>。</p>
+<p>所以，拒絕吐氣只會讓警方少一項吐氣數值，不會讓其他證據消失。若現場錄影顯示駕駛蛇行、步態明顯不穩、語無倫次，或另有合法取得的血液檢測，檢察官仍可能依《中華民國刑法》第185條之3偵辦。刑事門檻與可能結果可再看<a href="/blog/breath-test-refusal-dui-guide/#s10" rel="noopener noreferrer">第一次酒駕的刑責與處理</a>。</p>
 <h2 id="s4">正常的酒測程序應該怎麼進行？</h2>
 <p>《警察職權行使法》第8條第1項第3款容許警察對已發生危害，或依客觀合理判斷易生危害的交通工具，要求駕駛接受酒精濃度測試。但實際吹測仍須依《違反道路交通管理事件統一裁罰基準及處理細則》第19條之2辦理，且檢測過程應全程連續錄影。</p>
 <p>現場可依下列順序檢查：</p>
@@ -421,7 +421,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>整理自己的狀況</strong>：工作、家庭、是否需要駕照維生、有沒有酒癮治療的需要。</li>
 <li><strong>不要再開車</strong>：案件處理期間再被查獲，後果會嚴重很多。</li>
 </ol>
-<p>準備做筆錄可以參考<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；收到地檢署傳票，見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>；緩起訴與緩刑的差別，見<a href="/blog/probation-what-it-means/" rel="noopener noreferrer">緩刑是什麼</a>。</p>
+<p>準備做筆錄可以參考<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；收到地檢署傳票，見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>；緩起訴與緩刑的差別，見<a href="/blog/probation-revocation-guide/" rel="noopener noreferrer">緩刑是什麼</a>。</p>
 <h2 id="s14">台中或嘉義的拒測案件，可以怎麼準備諮詢？</h2>
 <p>預約前先按時間排列「飲酒結束、攔停、第一次吹測、重測、告知拒測效果、製單、移送或採血」各節點；不確定的時間可標示約略範圍，不要事後自行補成精確數字。若同車人看到完整過程，也可先記下其姓名與可證明的事項。</p>
 <p>案件若同時涉及刑事酒駕、交通事故或駕照工作需求，可向<a href="/lawyers/zhang-rong-cheng/" rel="noopener noreferrer">張榮成律師</a>說明完整狀況。服務內容與地點可見<a href="/criminal-defense/" rel="noopener noreferrer">刑事辯護</a>、<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>及<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>。</p>

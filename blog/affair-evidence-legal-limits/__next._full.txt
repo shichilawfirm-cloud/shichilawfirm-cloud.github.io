@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","affair-evidence-legal-limits",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","affair-evidence-legal-limits","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","affair-evidence-legal-limits",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","affair-evidence-legal-limits","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -201,7 +201,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 46:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 47:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"通姦已除罪，外遇在法律上還剩哪些後果？"}]
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"已經錄了、看了，或收到通知：接下來怎麼收手？"}]]}]
-4b:T291c,<p>你懷疑另一半外遇。也許你已經在車上放了錄音筆，或正想趁對方睡著時試試手機密碼，又或者打算跟到那個人的住處門口。你想的是：只要拿到證據，離婚和求償就有把握。</p>
+4b:T2921,<p>你懷疑另一半外遇。也許你已經在車上放了錄音筆，或正想趁對方睡著時試試手機密碼，又或者打算跟到那個人的住處門口。你想的是：只要拿到證據，離婚和求償就有把握。</p>
 <p><strong>先停一下。蒐證要看「怎麼取得」，不是只看「拿到了什麼」。</strong>偷錄非公開的對話、闖進別人住處、破解手機或帳號，這些方式本身可能就是犯罪，證據拿到了，自己反而惹上官司。</p>
 <h2 id="s1">偷錄、闖入、解鎖手機：各會碰到哪一條刑法？</h2>
 <table>
@@ -270,7 +270,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>已經做了才發現可能有問題</strong>：不要刪除、不要再擴大，也不要隨意向對方承認或解釋，先找律師評估。</li>
 <li><strong>被通知到案</strong>：先看<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>，不要在沒有準備的情況下做筆錄。</li>
 </ol>
-<p>被指控違法蒐證時，通常會先由警察機關通知到場，再移送地檢署。通知書會寫明承辦機關與到場日期，一切以通知書記載為準。通知書上寫的罪名只是初步的認定，不代表最後結果。如果收到地檢署傳票，可以參考<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。在台中或嘉義收到通知的，可以先帶著通知書到<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>或<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>討論。</p>
+<p>被指控違法蒐證時，通常會先由警察機關通知到場，再移送地檢署。通知書會寫明承辦機關與到場日期，一切以通知書記載為準。通知書上寫的罪名只是初步的認定，不代表最後結果。如果收到地檢署傳票，可以參考<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。在台中或嘉義收到通知的，可以先帶著通知書到<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>或<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>討論。</p>
 <h2 id="s7">本文依據哪些官方法源？</h2>
 <p>本文引用的法源：</p>
 <ul>

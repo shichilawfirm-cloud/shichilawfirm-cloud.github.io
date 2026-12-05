@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","copyright-using-online-images",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","copyright-using-online-images","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","copyright-using-online-images",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","copyright-using-online-images","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -200,7 +200,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 45:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 46:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"民事賠償：一萬到一百萬元、最高五百萬元是怎麼來的？"}]
 47:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"和解、撤回告訴有用嗎？第100條的例外與修法提醒"}]]}]
-4a:T2728,<p><strong>網路上看得到的圖片，不等於可以自由使用。</strong>關於網路圖片，最常聽到三種說法，但都不完全對：</p>
+4a:T272d,<p><strong>網路上看得到的圖片，不等於可以自由使用。</strong>關於網路圖片，最常聽到三種說法，但都不完全對：</p>
 <ol>
 <li><strong>「沒有浮水印、沒寫版權所有，就可以用。」</strong>其實《著作權法》第10條規定，著作人於著作完成時享有著作權。不需要註冊，也不需要加浮水印或寫「版權所有」，創作完成就受保護。</li>
 <li><strong>「只是下載存在電腦，沒有公開，就不算。」</strong>其實下載存檔可能就是第3條第1項第5款的「重製」；只是現行第91條第4項另有規定，著作僅供個人參考或合理使用者，不構成著作權侵害。</li>
@@ -213,7 +213,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>整理圖片來源</strong>：從哪裡下載、有沒有授權條款、有沒有付費購買或委託創作。</li>
 <li><strong>查清楚對方主張的是哪張圖、哪個使用情形</strong>，不要一次承認全部。</li>
 <li><strong>留意對方要求的和解金額與條件</strong>，簽署前確認授權範圍、期間、是否包含已經發出去的內容。</li>
-<li><strong>如果是警察通知</strong>，見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；如果是檢察官傳票，見<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</li>
+<li><strong>如果是警察通知</strong>，見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；如果是檢察官傳票，見<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">收到地檢署傳票怎麼辦</a>。</li>
 </ol>
 <p>通常由權利人提出告訴，警察機關或檢察署通知到場說明。不論在台中或嘉義，要到哪個機關、哪一天到場，以通知書記載的承辦機關為準。</p>
 <h2 id="s2">下載、截圖、貼文、修圖，在法律上各算哪一種利用？</h2>

@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","drug-observation-rehabilitation-process",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","drug-observation-rehabilitation-process","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","drug-observation-rehabilitation-process",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","drug-observation-rehabilitation-process","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -203,7 +203,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"不服觀察勒戒裁定：三十日內聲請重新審理"}]]}]
 49:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"出來以後：三年內與三年後再被查獲，結果差在哪？"}]]}]
 4a:["$","li","s8",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"08"}],["$","a",null,{"href":"#s8","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"未成年人、追訴權時效，有什麼特別規定？"}]]}]
-4d:T2e84,<p>觀察勒戒最讓人不安的，是不知道會走多久、下一步是什麼。先把整條路按時間排出來：</p>
+4d:T2e9e,<p>觀察勒戒最讓人不安的，是不知道會走多久、下一步是什麼。先把整條路按時間排出來：</p>
 <table>
 <thead>
 <tr>
@@ -254,7 +254,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>附條件緩起訴</strong>：依第24條第1項，檢察官如果先依《刑事訴訟法》規定作附條件的緩起訴處分（條文提到的戒癮治療就是其中一種），第20條第1項的程序就不適用。第24條第3項規定，檢察官作戒癮治療的緩起訴前，應徵詢醫療機構意見。要不要給、給什麼條件，由檢察官依個案決定。緩起訴若被撤銷，依第24條第2項，檢察官應繼續偵查或起訴。</li>
 <li><strong>自動求助</strong>：依第21條第1項，在犯罪未發覺前，自動向衛生福利部指定的醫療機構請求治療，醫療機構免將請求治療者送法院或檢察機關；治療中被查獲，依第2項，應由檢察官為不起訴處分，但以一次為限。</li>
 </ol>
-<p>緩起訴與緩刑的差別，可參考<a href="/blog/probation-what-it-means/" rel="noopener noreferrer">緩刑與緩起訴是什麼意思</a>。</p>
+<p>緩起訴與緩刑的差別，可參考<a href="/blog/probation-revocation-guide/" rel="noopener noreferrer">緩刑與緩起訴是什麼意思</a>。</p>
 <h2 id="s3">從聲請到裁定這幾天：二十四小時期限與要先備好的資料</h2>
 <ol>
 <li><strong>看清楚文件</strong>：是檢察官的聲請書、法院的訊問通知，還是裁定書。不同文件，可以做的事不同。</li>
@@ -262,7 +262,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>整理過去紀錄</strong>：過去有沒有做過觀察勒戒、強制戒治、緩起訴，日期是哪一天，這會決定適用哪一條。</li>
 <li><strong>想清楚是否適合戒癮治療</strong>：若有醫療需求，可以和律師討論是否向檢察官表達治療意願。</li>
 </ol>
-<p>在台中或嘉義被查獲，是否聲請觀察勒戒、由哪個法院處理，同樣以通知書與裁判書記載的承辦機關為準。若還要區分施用、持有、轉讓與販賣的刑責，可先看<a href="/blog/drug-case-sentence-guide/" rel="noopener noreferrer">毒品案件刑度總覽</a>；到警局之後的程序，見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>。</p>
+<p>在台中或嘉義被查獲，是否聲請觀察勒戒、由哪個法院處理，同樣以通知書與裁判書記載的承辦機關為準。若還要區分施用、持有、轉讓與販賣的刑責，可先看<a href="/blog/drug-source-confession-sentence-reduction-guide/" rel="noopener noreferrer">毒品案件刑度總覽</a>；到警局之後的程序，見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>。</p>
 <h2 id="s4">去觀察勒戒要帶什麼？家屬可以送哪些物品？</h2>
 <p>先說結論：<strong>不要把觀察勒戒當成一般住院或住宿，自行準備一大包行李；先看裁定、通知與實際執行機關的最新規定。</strong>依《觀察勒戒處分執行條例》第11條，送入生活必需品的種類、數量可以受限制，而且飲食不得送入。</p>
 <p>以法務部矯正署臺中戒治所目前公開的規定為例，每一送入人對個別收容人每月限送一次；衣、褲、帽、襪、內衣及內褲各以三件為限，被、毯、床單、枕頭、肥皂、牙膏、牙刷及毛巾各以一件為限，另可在限制內送入書刊、信封信紙、郵票、筆與親友照片。若物品已超過日常需要或保管空間，機關仍可限制或禁止送入。</p>

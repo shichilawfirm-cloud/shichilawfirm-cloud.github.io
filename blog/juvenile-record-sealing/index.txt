@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","juvenile-record-sealing",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","juvenile-record-sealing","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","juvenile-record-sealing",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","juvenile-record-sealing","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -199,7 +199,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 44:["$","li",null,{"children":["$","$L10",null,{"href":"/process/taichung-criminal-lawyer/","prefetch":false,"className":"hover:text-[#e3c98a]","children":"台中刑事律師推薦怎麼選"}]}]
 45:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 46:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"想向少年法院確認塗銷進度，家長要帶哪些資料？"}]
-49:T1e55,<p><strong>孩子少年時期的紀錄，會不會跟著他一輩子？家長最常卡在下面三個誤會：</strong></p>
+49:T1e58,<p><strong>孩子少年時期的紀錄，會不會跟著他一輩子？家長最常卡在下面三個誤會：</strong></p>
 <ol>
 <li><strong>「滿十八歲，紀錄就自動沒了。」</strong> 其實法條的起算點是處分或刑執行完畢，不是年滿十八歲。</li>
 <li><strong>「被裁定不付審理，就完全沒有任何影響。」</strong> 其實法條是規定裁定確定後視為未曾受宣告，但案件期間的調查與處理仍是真實發生過的事。</li>
@@ -242,7 +242,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <h2 id="s3">案件被移送檢察官之後，紀錄怎麼算？</h2>
 <p>少年案件被移送檢察官、進入刑事程序後，結果可能是不起訴、緩起訴、緩刑、判刑確定或無罪。</p>
 <p>這些結果在第83條之1裡各有位置。第1項提到「受保護處分或刑之執行完畢或赦免三年後」，也就是刑的執行也有三年的視為未曾受宣告期間。第2項則涵蓋緩刑期滿、無罪、免訴、不受理、緩起訴期滿、不起訴確定等塗銷情形。</p>
-<p>至於紀錄在警察、檢察署等不同系統裡各自怎麼顯示，條文沒有逐一規定。若想了解一般前科與良民證的關係，可以另行參考站內關於<a href="/blog/probation-what-it-means/" rel="noopener noreferrer">緩刑與緩起訴</a>的說明。孩子的案件若還在進行，可以同時了解<a href="/process/indictment-received/" rel="noopener noreferrer">收到起訴書怎麼辦</a>與<a href="/process/criminal-appeal-guide/" rel="noopener noreferrer">刑事上訴</a>的程序。</p>
+<p>至於紀錄在警察、檢察署等不同系統裡各自怎麼顯示，條文沒有逐一規定。若想了解一般前科與良民證的關係，可以另行參考站內關於<a href="/blog/probation-revocation-guide/" rel="noopener noreferrer">緩刑與緩起訴</a>的說明。孩子的案件若還在進行，可以同時了解<a href="/process/indictment-received/" rel="noopener noreferrer">收到起訴書怎麼辦</a>與<a href="/process/criminal-appeal-guide/" rel="noopener noreferrer">刑事上訴</a>的程序。</p>
 <h2 id="s4">紀錄還沒塗銷，別人可以要求提供孩子的資料嗎？</h2>
 <p>《少年事件處理法》第83條之1第3項限制了前案紀錄及資料的提供：少年法院和其他任何機關、機構、團體或個人，原則上都不得提供。例外有兩種：</p>
 <ul>

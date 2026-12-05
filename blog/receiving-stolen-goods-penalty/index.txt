@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","receiving-stolen-goods-penalty",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","receiving-stolen-goods-penalty","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","receiving-stolen-goods-penalty",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","receiving-stolen-goods-penalty","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -201,7 +201,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 46:["$","div",null,{"className":"mt-14 border-t border-white/10 px-6 py-5 text-center text-xs tracking-wide text-white/40","children":["© ",2026," 時起法律事務所 SHICHI LAW FIRM｜本網站內容為一般法律資訊，非個案法律意見。"]}]
 47:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"幫家人或朋友保管、載貨，責任會比較輕嗎？"}]
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"接到警局電話後，到場做筆錄前先準備哪五件事？"}]]}]
-4b:T1e71,<p>你在網路上買了一件價格看起來不錯的二手商品，用了一段時間，突然接到警察電話，說那件東西是贓物，請你到場說明。你付了錢、也不認識真正的失主，現在卻變成被調查的人。</p>
+4b:T1e76,<p>你在網路上買了一件價格看起來不錯的二手商品，用了一段時間，突然接到警察電話，說那件東西是贓物，請你到場說明。你付了錢、也不認識真正的失主，現在卻變成被調查的人。</p>
 <p><strong>先講結論：贓物罪處罰的是「知道、或已經預見東西可能是贓物，還是收下、搬運、保管、買下或居中牽線」的人，不是所有買到問題商品的人。</strong>所以被警察通知時，最關鍵的問題是：你當時知不知道、有沒有可能預見這東西來路不正。</p>
 <h2 id="s1">東西被認定是贓物，為什麼你「當時知不知道」最關鍵？</h2>
 <p>《中華民國刑法》第12條規定，行為非出於故意或過失者，不罰；過失行為要有特別規定才處罰。贓物罪（第349條）沒有處罰過失的規定，所以單純不小心、沒想到，通常不成立這一條。</p>
@@ -269,7 +269,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>不要自行銷毀、轉賣或丟棄東西</strong>：這可能讓你的說法更難被相信。</li>
 <li><strong>想清楚再做筆錄</strong>：記憶不確定的地方就說不確定，不要為了顯得合理而補充細節。</li>
 </ol>
-<p>通知書的處理見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>，之後若收到地檢署傳票，可看<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。需要當面整理交易紀錄時，事務所在<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>都有據點。</p>
+<p>通知書的處理見<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>，之後若收到地檢署傳票，可看<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。需要當面整理交易紀錄時，事務所在<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>都有據點。</p>
 <h2 id="s7">本文依據哪些官方法源？</h2>
 <p>本文引用的法源：</p>
 <ul>

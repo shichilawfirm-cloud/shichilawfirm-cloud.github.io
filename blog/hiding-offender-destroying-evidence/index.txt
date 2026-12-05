@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","hiding-offender-destroying-evidence",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","hiding-offender-destroying-evidence","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","hiding-offender-destroying-evidence",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","hiding-offender-destroying-evidence","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -202,7 +202,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 47:["$","a",null,{"href":"#s5","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"被藏的是家人：第167條減免的對象與條件"}]
 48:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"藏匿犯人與湮滅證據的刑度、減免對照"}]]}]
 49:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"收到通知書：先看清楚自己是「被告」還是「證人」"}]]}]
-4c:T1ff7,<p>朋友半夜打電話給你，說他出了事，想來你家住幾天。隔天他又傳訊息，請你把你們之間的聊天紀錄刪一刪。你心想，只是幫個忙而已。</p>
+4c:T1ffc,<p>朋友半夜打電話給你，說他出了事，想來你家住幾天。隔天他又傳訊息，請你把你們之間的聊天紀錄刪一刪。你心想，只是幫個忙而已。</p>
 <p><strong>幫朋友躲警察，可能成立藏匿犯人罪；幫他刪證據，可能成立湮滅證據罪，兩種都是處不超過二年的有期徒刑，或拘役、罰金（上限一萬五千元）。</strong>出發點是義氣，法律上看的是你做了什麼。</p>
 <h2 id="s1">讓朋友借住、替他去認罪：第164條藏匿犯人與頂替</h2>
 <p>依《中華民國刑法》第164條第1項，窩藏犯人，或是窩藏依法被逮捕、拘禁後脫逃的人，或者幫他們躲開追查，最重可處二年有期徒刑；也可能只判拘役，或科罰金，罰金上限一萬五千元。</p>
@@ -281,7 +281,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 </tbody></table>
 <h2 id="s7">收到通知書：先看清楚自己是「被告」還是「證人」</h2>
 <p>在台中或嘉義，警察機關或地檢署通常會以通知書、傳票通知你到場，應到的機關與時間以文件上記載為準。通知書上寫的是「被告」「犯罪嫌疑人」還是「證人」，要先看清楚，因為兩種身分的準備方式不同。</p>
-<p>若是警局通知，可以先讀<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；若是地檢署傳票，可參考<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。把時間表和對話整理好後，可以到<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>或<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>與<a href="/lawyers/zhang-rong-cheng/" rel="noopener noreferrer">張榮成律師</a>一起確認怎麼說明。</p>
+<p>若是警局通知，可以先讀<a href="/process/police-notice/" rel="noopener noreferrer">收到警局通知書怎麼辦</a>；若是地檢署傳票，可參考<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署傳票怎麼辦</a>。把時間表和對話整理好後，可以到<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>或<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>與<a href="/lawyers/zhang-rong-cheng/" rel="noopener noreferrer">張榮成律師</a>一起確認怎麼說明。</p>
 <h2 id="s8">本文依據哪些官方法源？</h2>
 <p>本文引用的法源：</p>
 <ul>

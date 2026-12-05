@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","prosecutor-sentencing-request-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","prosecutor-sentencing-request-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","prosecutor-sentencing-request-guide",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","prosecutor-sentencing-request-guide","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -201,7 +201,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 46:["$","li","s6",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"06"}],["$","a",null,{"href":"#s6","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"法院量刑時會看哪些資料？"}]]}]
 47:["$","li","s7",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"07"}],["$","a",null,{"href":"#s7","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"判決超過求刑時，應先檢查什麼？"}]]}]
 48:["$","li","s8",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"08"}],["$","a",null,{"href":"#s8","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"檢察官求刑常見問題有哪些？"}]]}]
-4b:T396d,<h2 id="s1">檢察官求刑代表什麼？</h2>
+4b:T395f,<h2 id="s1">檢察官求刑代表什麼？</h2>
 <p>法庭調查證據結束後，《刑事訴訟法》第289條要求檢察官、被告與辯護人先就事實及法律辯論，再就科刑範圍辯論。檢察官在這個階段表示「請從重量刑」「建請判處有期徒刑一年」或「請依法量處」，都是對法院提出科刑意見。</p>
 <p>但檢察官負責舉證與論告，法院負責審判，兩者職責不同。依《刑事訴訟法》第299條，法院認為被告犯罪已經證明，才諭知科刑判決；法律規定免除其刑時，則應諭知免刑判決。刑度仍要回到犯罪所適用的法定刑、加重減輕事由與全案量刑資料。一般求刑既不是檢察官替法院預先下判決，也不是被告可以據此確定最終刑度的承諾。</p>
 <h2 id="s2">法院可以判得比一般求刑更重或更輕嗎？</h2>
@@ -246,7 +246,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>說明個人責任資料</strong>：生活狀況、扶養、工作、健康與品行可以提出，但須與責任及再犯風險有實質關聯。</li>
 <li><strong>分開處理減刑與緩刑</strong>：法定減刑、法院依《中華民國刑法》第59條酌減，以及《中華民國刑法》第74條緩刑，各自有不同要件。</li>
 </ol>
-<p>其中，《中華民國刑法》第74條要求法院先宣告不超過2年的有期徒刑，或拘役、罰金，再核對法定前科條件，並認為暫不執行刑罰適當，才得宣告2年以上5年以下緩刑。認罪、初犯、和解或檢察官請求緩刑，都不會單獨保證特定結果。若涉及詐欺賠償與自白，可再看<a href="/blog/fraud-sentence-reduction-restitution/" rel="noopener noreferrer">詐欺案件減刑條件</a>；若想理解緩刑效果，可參考<a href="/blog/probation-what-it-means/" rel="noopener noreferrer">緩刑是什麼</a>。</p>
+<p>其中，《中華民國刑法》第74條要求法院先宣告不超過2年的有期徒刑，或拘役、罰金，再核對法定前科條件，並認為暫不執行刑罰適當，才得宣告2年以上5年以下緩刑。認罪、初犯、和解或檢察官請求緩刑，都不會單獨保證特定結果。若涉及詐欺賠償與自白，可再看<a href="/blog/fraud-mule-sentence/" rel="noopener noreferrer">詐欺案件減刑條件</a>；若想理解緩刑效果，可參考<a href="/blog/probation-revocation-guide/" rel="noopener noreferrer">緩刑是什麼</a>。</p>
 <h2 id="s7">判決超過求刑時，應先檢查什麼？</h2>
 <p>收到判決後，先保存信封並記錄送達日期，再依序比對：</p>
 <ol>

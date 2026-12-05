@@ -136,7 +136,7 @@ a:I[68027,["/_next/static/chunks/368k6g7qjvarj.js"],"default",1]
   },{capture:true});
 }());
 8:X
-0:{"P":null,"c":["","blog","car-accident-first-steps",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","car-accident-first-steps","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cqT_A8qqUdaTKpED0ptEP"}
+0:{"P":null,"c":["","blog","car-accident-first-steps",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","car-accident-first-steps","d",["category"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/368k6g7qjvarj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","className":"oswald_8acee5a1-module__q-21zq__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"id":"line-attribution-entry","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PcAqa3iMbY6mJ0s4zx0EU"}
 d:I[39756,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 e:I[37457,["/_next/static/chunks/368k6g7qjvarj.js"],"default"]
 f:I[24323,["/_next/static/chunks/368k6g7qjvarj.js","/_next/static/chunks/1fi7lohllx8c0.js"],"Header"]
@@ -212,7 +212,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 51:["$","li","s15",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"15"}],["$","a",null,{"href":"#s15","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"事故後主動向警察說明，算不算自首、能不能減刑？"}]]}]
 52:["$","li","s16",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"16"}],["$","a",null,{"href":"#s16","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"判二年以下才可能緩刑：法院還會附什麼條件？"}]]}]
 53:["$","li","s17",{"className":"flex gap-2","children":[["$","span",null,{"className":"shrink-0 font-semibold text-[#b8933f]","children":"17"}],["$","a",null,{"href":"#s17","className":"underline decoration-[#c9a961]/40 underline-offset-4 hover:text-[#8a6a1f]","children":"車禍被告過失傷害，如何自保並按順序處理？"}]]}]
-56:T6529,<p><strong>車禍過失傷害，一般傷害最高可判一年有期徒刑，或拘役，或罰金新臺幣十萬元以內；致重傷者最高可判三年有期徒刑，或拘役，或罰金新臺幣三十萬元以內。被害人應在知悉犯人後六個月內提出告訴並保存診斷與事故資料；被告應保存影像、核對筆錄及肇責證據。和解不等於完成撤告。</strong></p>
+56:T6531,<p><strong>車禍過失傷害，一般傷害最高可判一年有期徒刑，或拘役，或罰金新臺幣十萬元以內；致重傷者最高可判三年有期徒刑，或拘役，或罰金新臺幣三十萬元以內。被害人應在知悉犯人後六個月內提出告訴並保存診斷與事故資料；被告應保存影像、核對筆錄及肇責證據。和解不等於完成撤告。</strong></p>
 <h2 id="s1">車禍過失傷害被告流程，通常會經過哪些階段？</h2>
 <p>車禍有人受傷、對方表示追究刑事責任後，案件通常從警方調查開始，再移送地方檢察署。每案不一定走完所有階段，也沒有固定結案天數：</p>
 <table>
@@ -424,7 +424,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <h2 id="s16">判二年以下才可能緩刑：法院還會附什麼條件？</h2>
 <p>緩刑是指刑罰宣告了，但暫時不執行，期間內沒有再出事，就不用入監。</p>
 <p>《中華民國刑法》第74條第1項規定，受不超過二年的有期徒刑，或拘役、罰金的宣告，並符合前科條件之一，法院認為暫不執行適當時，得宣告二年以上五年以下的緩刑，期間自裁判確定之日起算。</p>
-<p>法院也可以在緩刑時附帶條件，例如向被害人道歉、立悔過書、支付相當數額的賠償、向公庫支付一定金額、提供義務勞務等。哪些人適合、附什麼條件，都由法院依個案決定。更多說明見<a href="/blog/probation-what-it-means/" rel="noopener noreferrer">緩刑與緩起訴是什麼</a>。</p>
+<p>法院也可以在緩刑時附帶條件，例如向被害人道歉、立悔過書、支付相當數額的賠償、向公庫支付一定金額、提供義務勞務等。哪些人適合、附什麼條件，都由法院依個案決定。更多說明見<a href="/blog/probation-revocation-guide/" rel="noopener noreferrer">緩刑與緩起訴是什麼</a>。</p>
 <h2 id="s17">車禍被告過失傷害，如何自保並按順序處理？</h2>
 <ol>
 <li><strong>保存證據</strong>：立即備份行車紀錄器、監視器線索、照片、定位、通話與救護資料。</li>
@@ -434,7 +434,7 @@ b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ywk2aapf5v6w
 <li><strong>設計和解與撤告條款</strong>：區分賠償、付款、撤告與民事權利，必要時透過鄉鎮市調解並送法院核定。</li>
 <li><strong>準備警詢或偵查庭</strong>：先決定是否爭執過失、因果關係或傷勢，再提出有利證據與適合的程序請求。</li>
 </ol>
-<p>時起法律事務所的<a href="/criminal-defense/traffic-injury/" rel="noopener noreferrer">車禍過失傷害辯護服務</a>可進一步查看肇責、保險、調解與偵查的處理方向。若已收到通知，可先參考<a href="/process/police-notice/" rel="noopener noreferrer">警詢前的準備與權利</a>及<a href="/blog/summons-prosecutor-investigation/" rel="noopener noreferrer">地檢署偵查庭流程</a>。服務地點見<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>，作者與承辦領域見<a href="/lawyers/zhang-rong-cheng/" rel="noopener noreferrer">張榮成律師</a>。</p>
+<p>時起法律事務所的<a href="/criminal-defense/traffic-injury/" rel="noopener noreferrer">車禍過失傷害辯護服務</a>可進一步查看肇責、保險、調解與偵查的處理方向。若已收到通知，可先參考<a href="/process/police-notice/" rel="noopener noreferrer">警詢前的準備與權利</a>及<a href="/blog/prosecutor-witness-to-defendant-guide/" rel="noopener noreferrer">地檢署偵查庭流程</a>。服務地點見<a href="/locations/taichung-west/" rel="noopener noreferrer">台中總所</a>與<a href="/locations/chiayi/" rel="noopener noreferrer">嘉義分所</a>，作者與承辦領域見<a href="/lawyers/zhang-rong-cheng/" rel="noopener noreferrer">張榮成律師</a>。</p>
 <h2 id="s18">本文依據哪些官方法源？</h2>
 <p>本文引用的法源：</p>
 <ul>
