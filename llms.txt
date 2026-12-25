@@ -26,14 +26,14 @@
 - [羈押庭與交保](https://defense.shichilawfirm.com/process/detention-hearing/)：查看聲請羈押後的到庭流程與律師可協助事項。
 ## 刑事辯護服務
 - [台中詐欺律師｜詐欺、車手與加重詐欺案件辯護](https://defense.shichilawfirm.com/criminal-defense/fraud/)：在台中被控詐欺、車手或加重詐欺，應先核對完整對話、金流、提款影像與共犯供述，再判斷知情、參與範圍、羈押及減刑。時起法律事務所位於台中市西區、臺中地方法院旁，由主持律師張榮成承辦刑事辯護；本站另列提供帳戶、幣商等去識別案例供查證。
-- [人頭帳戶、警示帳戶、幫助詐欺案件](https://defense.shichilawfirm.com/criminal-defense/mule-account/)：人頭帳戶案件要分三條線：無正當理由交付可受《洗錢防制法》第22條告誡；三種法定情形另成立同條第3項之罪；即使不符合三款，仍可能另涉幫助詐欺或第19條洗錢，須依故意與客觀證據判斷。
+- [人頭帳戶、警示帳戶、幫助詐欺案件](https://defense.shichilawfirm.com/criminal-defense/mule-account/)：交出一個帳戶、沒有拿錢，仍要查明交付原因和誰能操作帳戶。《洗錢防制法》第22條規定了告誡及刑事處罰的不同條件。是否涉及幫助詐欺，還要看交付當時是否有幫助他人詐欺的故意。
 - [洗錢防制法案件辯護](https://defense.shichilawfirm.com/criminal-defense/money-laundering/)：現行《洗錢防制法》第19條處罰第2條四類洗錢行為；帳戶入帳或買賣USDT不會單憑形式當然成立，仍要核對具體洗錢行為、資金性質、主觀認識及法幣與鏈上交易證據。
 - [台中毒品案件辯護與刑事上訴](https://defense.shichilawfirm.com/criminal-defense/drugs/)：販賣或運輸毒品屬重罪，實際辯護應逐項核對搜索扣押、手機對話、金流、鑑定、共同被告指證與自白形成過程。
 - [妨害性自主、性騷擾案件辯護](https://defense.shichilawfirm.com/criminal-defense/sex-offense/)：妨害性自主被告辯護不能只比較雙方說法；應把歷次陳述、完整對話、行蹤、通聯、驗傷、鑑定與數位資料放回同一時間軸，再分別檢驗違反意願、不能或不知抗拒、年齡與權勢關係等要件。
 - [傷害、恐嚇、強盜與重大暴力案件](https://defense.shichilawfirm.com/criminal-defense/violence/)：普通傷害罪最重五年，原則上告訴乃論；和解後仍要依法撤告。若另涉重傷、妨害公務、恐嚇、妨害自由或強盜，不能用同一套撤告結論，應先分清罪名與客觀證據。
 - [車禍過失傷害、過失致死與事故逃逸辯護](https://defense.shichilawfirm.com/criminal-defense/traffic-injury/)：台中交通刑事案件應先核對行車紀錄器、監視器、初判表、事故鑑定、診斷與賠償資料，再區分過失傷害、過失致死或交通事故逃逸；和解不會當然終結所有刑事追訴。
 - [張榮成律師｜羈押庭、禁見接見、聲請具保與抗告](https://defense.shichilawfirm.com/criminal-defense/bail/)：羈押、禁見、具保或抗告，要先確認聲押或禁見裁定的理由與期間，再決定聲請具保或抗告的方向。家屬被禁止接見，也不當然等於律師不能會見。
-- [警示帳戶、告誡處分怎麼辦](https://defense.shichilawfirm.com/criminal-defense/warning-account/)：帳戶被警示、收到告誡書，先分清三件事：警示帳戶是銀行依通報的金融限制、告誡是警察機關的行政處分、刑事責任另由檢察官判斷；不服告誡原則上應在送達次日起三十日內依法提起訴願。
+- [警示帳戶、告誡處分怎麼辦](https://defense.shichilawfirm.com/criminal-defense/warning-account/)：警示帳戶要向原通報機關查詢。銀行接到原機關解除通知或警示期限屆滿，才能解除該項限制。告誡處分要另外處理，依《訴願法》第14條第1項，原則上應自處分送達次日起30日內提起訴願。
 - [背信、侵占、偽造文書](https://defense.shichilawfirm.com/criminal-defense/economic-crime/)：被控背信、侵占或偽造文書，先分清受託任務、財物持有、授權範圍、不法意圖、損害與文件製作及行使，再以帳務、原始文件、完整對話和數位紀錄逐一核對犯罪要件。
 - [妨害名譽、公然侮辱、誹謗案件](https://defense.shichilawfirm.com/criminal-defense/defamation/)：公然侮辱不能只憑粗俗字詞認定，須依完整表意脈絡判斷是否故意公然貶損名譽、逾越一般人可合理忍受範圍，並權衡名譽權與言論自由；誹謗則須另核對指摘或傳述的具體事實、散布意圖與不罰事由。
 - [人頭帳戶情境故事：100種被騙交付帳戶、代收轉款的經過](https://defense.shichilawfirm.com/criminal-defense/mule-account/stories/)：依常見風險整理並改編的複合情境，並說明出事後先做什麼，以及律師可協助的程序判斷、證據整理、陪同詢問與書面答辯。
