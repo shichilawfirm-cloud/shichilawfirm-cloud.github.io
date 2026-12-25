@@ -1052,7 +1052,7 @@ A：偵查中因偵查不公開原則，被告與辯護人原則上不能自由�
 - 法律扶助：依法律扶助法第5條，低收入戶、中低收入戶、資產與收入低於一定標準的人，或被追訴的罪名法定最低刑度在三年以上、偵查初次詢問或審判中沒有辯護人時，可以向法律扶助基金會申請。
 - 審判中指定辯護：依刑事訴訟法第31條第1項，法定最低刑度三年以上的罪、被告因身心障礙無法完全陳述、具原住民身分且經依通常程序起訴或審判、低收入戶或中低收入戶聲請等情形，審判中沒有選任辯護人時，審判長應指定辯護人。
 
-#### 法源與查核日期
+法規依據（11 項）
 
 以下條文於 2026-10-11 在全國法規資料庫查核；通譯相關資料於 2026-10-22 實質查核：
 
@@ -1165,9 +1165,7 @@ A：案件不是刑事程序、可能有利益衝突、急迫期日無法配合�
 
 羈押庭本身的流程見家人被聲請羈押怎麼辦（https://defense.shichilawfirm.com/process/detention-hearing/）；被起訴後的程序見收到起訴書怎麼辦（https://defense.shichilawfirm.com/process/indictment-received/）；事務所的相關說明見羈押與交保（https://defense.shichilawfirm.com/criminal-defense/bail/）。服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 法源與查核日期
-
-本文引用的法源：
+法規依據（14 項）
 
 - 《刑事訴訟法》第93條：逕命具保、責付或限制住居（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=93）
 - 《刑事訴訟法》第93條之2：限制出境、出海（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=93-2）
@@ -1444,9 +1442,7 @@ A：要連結到原判決的具體錯誤才有意義，例如法院漏看完整�
 
 判決本身想不想再爭取，要看是否還在上訴期內，見刑事判決不服怎麼上訴（https://defense.shichilawfirm.com/process/criminal-appeal-guide/）。如果是緩刑被撤銷後的執行，見緩刑與緩起訴（https://defense.shichilawfirm.com/blog/probation-revocation-guide/）；已入監後要確認何時達到得報請假釋的最低執行期間、審查會通過後多久釋放，另見假釋條件與出監流程（https://defense.shichilawfirm.com/blog/parole-conditions-guide/）。傳票、判決書與診斷證明可以一起帶到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），由張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）在報到日前看過，再決定要向檢察官說明什麼。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（10 項）
 
 - 《刑事訴訟法》第456條：裁判確定後執行（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=456）
 - 《刑事訴訟法》第457條：檢察官指揮執行（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=457）
@@ -1458,8 +1454,6 @@ A：要連結到原判決的具體錯誤才有意義，例如法院漏看完整�
 - 《刑事訴訟法》第479條：易服社會勞動或易服勞役由檢察官命令（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=479）
 - 《刑事訴訟法》第484條：對執行指揮聲明異議（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=484）
 - 《中華民國刑法》第41條：易科罰金與易服社會勞動（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=41）
-
-本文是一般法律資訊，不能取代律師依判決書、執行傳票與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：執行傳票上寫的那天，一定要到嗎？
@@ -1564,9 +1558,7 @@ A：《刑事訴訟法》第470條第1項、第2項規定，罰金、罰鍰、�
 
 被逮捕的階段，法條本身沒有寫明家屬可以接見，所以不要預設見得到，也不要在機關門口與承辦人爭執。進入羈押後，依第105條第4項，禁止或扣押的對象、範圍及期間，偵查中由檢察官、審判階段由審判長或受命法官指定，並不得限制被告正當防禦的權利。哪些人可以探視、可以送什麼東西，以看守所與法院的書面通知為準；羈押裁定書上會記載法院、案號和羈押處所。後續想爭取具保，可參考羈押與交保（https://defense.shichilawfirm.com/criminal-defense/bail/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（12 項）
 
 - 《刑事訴訟法》第27條：選任辯護人及家屬獨立選任（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=27）
 - 《刑事訴訟法》第34條：辯護人接見與互通書信（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=34）
@@ -1580,8 +1572,6 @@ A：《刑事訴訟法》第470條第1項、第2項規定，罰金、罰鍰、�
 - 《刑事訴訟法》第101條：羈押的要件（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=101）
 - 《刑事訴訟法》第101條之1：預防性羈押的要件（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=101-1）
 - 《刑事訴訟法》第105條：羈押被告的接見通信與禁止（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=105）
-
-本文是一般法律資訊，不能取代律師依通知書、羈押裁定與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：家人被逮捕，警察一定會通知我嗎？
@@ -1697,9 +1687,7 @@ A：刑事訴訟法第93條第5項規定，法院至深夜仍未訊問完畢，�
 
 所以處分確定後，孩子在執行期間的表現同樣重要。從收到通知到執行結束，每一站都可以帶著通知書、裁定書和孩子的資料，到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）與張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）討論當下該怎麼因應。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（16 項）
 
 - 《少年事件處理法》第1-1條：本法與其他法律的關係（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010011&flno=1-1）
 - 《少年事件處理法》第2條：少年的定義（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010011&flno=2）
@@ -1717,8 +1705,6 @@ A：刑事訴訟法第93條第5項規定，法院至深夜仍未訊問完畢，�
 - 《少年事件處理法》第55-1條：勞動服務時數（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010011&flno=55-1）
 - 《少年事件處理法》第55-2條：安置輔導期間（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010011&flno=55-2）
 - 《少年事件處理法》第56條：感化教育的免除或停止（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010011&flno=56）
-
-本文是一般法律資訊，不能取代律師依少年調查報告、通知書與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：少年事件處理法說的「少年」，是指幾歲的孩子？
@@ -1793,9 +1779,7 @@ A：少年事件處理法第42條第1項列了四種：訓誡並得予以假日�
 
 以發布通緝的機關為準，不一定是住家附近的地檢署或法院。不確定時，先由家人或律師向承辦機關確認案號與股別。事務所的相關說明見羈押與交保（https://defense.shichilawfirm.com/criminal-defense/bail/），服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 法源與查核日期
-
-本文引用的法源：
+法規依據（7 項）
 
 - 《刑事訴訟法》第75條：傳喚不到之拘提（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=75）
 - 《刑事訴訟法》第84條：通緝的原因（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=84）
@@ -1951,9 +1935,7 @@ A：可能。執行拘提逮捕解送使用戒具實施辦法第7條規定，通
 
 偵查階段的說明見收到地檢署傳票怎麼辦（https://defense.shichilawfirm.com/blog/prosecutor-witness-to-defendant-guide/）；被羈押中的案件見家人被聲請羈押怎麼辦（https://defense.shichilawfirm.com/process/detention-hearing/）；緩刑的條件見緩刑是什麼（https://defense.shichilawfirm.com/blog/probation-revocation-guide/）。服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 法源與查核日期
-
-本文引用的法源：
+法規依據（16 項）
 
 - 司法院「案件進度查詢」：刑事案件查詢資格與庭期資訊限制（https://www.judicial.gov.tw/tw/cp-248-58078-29883-1.html）
 
@@ -2510,9 +2492,7 @@ A：可以。依刑事訴訟法第41條及第43條之1，筆錄應向受詢問�
 
 之後若收到地檢署的證人傳票，程序上會有具結與偽證責任，可參考收到地檢署傳票怎麼辦（https://defense.shichilawfirm.com/blog/prosecutor-witness-to-defendant-guide/）。服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（15 項）
 
 - 《刑事訴訟法》第71條之1：通知犯罪嫌疑人到場（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=71-1）
 - 《刑事訴訟法》第95條：訊問被告前應告知事項（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=95）
@@ -2529,8 +2509,6 @@ A：可以。依刑事訴訟法第41條及第43條之1，筆錄應向受詢問�
 - 《刑事訴訟法》第196條之1：警察通知證人到場（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=196-1）
 - 《刑事訴訟法》第245條：偵查不公開與辯護人在場（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=245）
 - 《中華民國刑法》第168條：偽證罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=168）
-
-本文是一般法律資訊，不能取代律師依通知書、傳票、筆錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：警察通知我當證人，不去會被拘提嗎？
@@ -2645,9 +2623,7 @@ A：有可能。程序身分會隨調查結果改變。若發問內容已指向�
 
 事務所過去就這個主題拍攝的短片：在 Instagram 觀看（https://www.instagram.com/reel/CztD1XEif2V/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（25 項）
 
 - 《刑事訴訟法》第42條：搜索、扣押筆錄（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=42）
 - 《刑事訴訟法》第89條：執行拘提或逮捕時的告知與書面通知（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=89）
@@ -2674,8 +2650,6 @@ A：有可能。程序身分會隨調查結果改變。若發問內容已指向�
 - 《刑事訴訟法》第152條：另案扣押（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=152）
 - 《刑事訴訟法》第404條：得抗告的裁定（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=404）
 - 《刑事訴訟法》第416條：對處分聲請撤銷或變更（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=416）
-
-本文是一般法律資訊，不能取代律師依搜索票、扣押物品目錄、筆錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：警察有搜索票，我可以不開門嗎？
@@ -2903,9 +2877,7 @@ A：對法院關於搜索、扣押的裁定，可依刑事訴訟法第404條第1
 - 沒分清不利陳述的證據類型：後續閱卷爭執證據能力前，必須先把卷內資料分成「本人供述、警詢筆錄、偵訊具結證述、扣案電磁紀錄與書證」，確認不利指控是否僅停留在警詢傳聞或未經核對的截圖片段，再決定攻擊順序。
 - 沒逐頁核對就簽下籠統同意書：在自願性同意搜索或非附隨扣押場合，一旦簽名確認「同意檢視全部資料」，日後要再主張逾越範圍的舉證門檻會大幅拉高；簽名前務必核對記載範圍與異議是否已記入筆錄。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（22 項）
 
 - 《刑事訴訟法》第42條：搜索、扣押筆錄與扣押物目錄（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=42）
 - 《刑事訴訟法》第95條：訊問前應告知事項（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=95）
@@ -2935,8 +2907,6 @@ A：對法院關於搜索、扣押的裁定，可依刑事訴訟法第404條第1
 常見問題：
 Q：手機被扣押後怎麼查詢，多久可以拿回來？
 A：法律沒有規定手機扣押後一律幾天內發還。先用扣押物收據、筆錄上的案號及承辦機關查詢目前由警察、檢察署或法院保管；依《刑事訴訟法》第142條，已無留存必要時應由法院裁定或檢察官命令發還，也可以具體說明工作、聯絡或資料需求，聲請發還或暫行發還。
-Q：張榮成律師有處理過手機數位證據的案件嗎？
-A：張榮成律師辯護的組織犯罪、加重詐欺與洗錢案件，經最高法院撤銷發回。這只代表該案的程序結果，不代表手機鑑識資格、勝率或其他案件結果。
 
 ### 刑事證據快消失怎麼辦？保全證據聲請資格、流程與5日規定
 網址：https://defense.shichilawfirm.com/blog/criminal-evidence-preservation-guide/
@@ -3149,9 +3119,7 @@ A：張榮成律師辯護的組織犯罪、加重詐欺與洗錢案件，經最�
 4. 把物品偷偷夾帶進去：可能違反看守所規範，甚至衍生新的調查。
 5. 只等禁見自動結束：應同步確認抗告、聲請具保、解除禁見及證據保全的程序需求，避免錯過短期救濟時點。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（10 項）
 
 - 《刑事訴訟法》第27條：本人及家屬選任辯護人（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=27）
 - 《刑事訴訟法》第34條：羈押被告與辯護人接見通信（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=34）
@@ -3515,9 +3483,7 @@ A：不一定。《羈押法》第15條規定，被告入所以分配多人舍�
 
 時起法律事務所的詐欺／車手案件辯護（https://defense.shichilawfirm.com/criminal-defense/fraud/）、洗錢防制法案件（https://defense.shichilawfirm.com/criminal-defense/money-laundering/）與人頭帳戶案件（https://defense.shichilawfirm.com/criminal-defense/mule-account/）可作為進一步程序導覽。服務地點可見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者與承辦領域見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。是否適合認罪、和解或主張特定減刑，仍須依犯罪日期、卷證與當事人的真實陳述個別判斷。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（16 項）
 
 - 《中華民國刑法》第2條：行為後法律變更與最有利法律（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=2）
 - 《中華民國刑法》第57條：科刑審酌事項（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=57）
@@ -3713,9 +3679,7 @@ A：可能，但不是看到車手稱呼就當然成立。仍要依證據判斷�
 
 若尚未製作筆錄，可先參考收到警局通知書怎麼辦（https://defense.shichilawfirm.com/process/police-notice/）與收到地檢署傳票怎麼辦（https://defense.shichilawfirm.com/blog/prosecutor-witness-to-defendant-guide/）；若帳戶已被列為警示，可查看警示帳戶解除流程（https://defense.shichilawfirm.com/blog/warning-account-removal-guide/）與人頭帳戶案件辯護（https://defense.shichilawfirm.com/criminal-defense/mule-account/）。
 
-#### 本文依據哪些官方法源與裁判？
-
-本文引用的法源：
+法規依據（10 項）
 
 - 《中華民國刑法》第2條：行為後法律變更與最有利法律（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=2）
 - 《中華民國刑法》第30條：幫助犯（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=30）
@@ -3952,7 +3916,7 @@ A：先固定行為日期、帳戶交付與失控過程、款項金額及流向�
 
 《毒品危害防制條例》第17條第1項明定要「因而查獲」。若尚未達到查獲結果，通常不能直接依該項減刑；其他量刑事項則由法院依完整卷證判斷。
 
-#### 官方法源與裁判
+法規依據（3 項）
 
 - 《毒品危害防制條例》第4條、第17條｜法務部全國法規資料庫（https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000008）
 - 最高法院115年度台上字第3172號刑事判決｜司法院裁判書系統
@@ -4112,9 +4076,7 @@ A：《毒品危害防制條例》第17條第1項以因而查獲其他正犯或�
 
 案件若涉及供出來源，可先看供出毒品來源就能減刑嗎（https://defense.shichilawfirm.com/blog/drug-source-confession-sentence-reduction-guide/）；毒品數量與鑑定問題則可讀持有毒品純質淨重門檻（https://defense.shichilawfirm.com/blog/drug-possession-pure-weight-threshold-guide/）及毒品案件刑度差別（https://defense.shichilawfirm.com/blog/drug-source-confession-sentence-reduction-guide/）。需要依完整對話、金流與扣押資料判斷，可參考毒品案件辯護服務（https://defense.shichilawfirm.com/criminal-defense/drugs/），服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者資訊見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（10 項）
 
 - 《毒品危害防制條例》第4條：製造、運輸、販賣毒品罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=4）
 - 《毒品危害防制條例》第5條：意圖販賣而持有毒品罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=5）
@@ -4126,8 +4088,6 @@ A：《毒品危害防制條例》第17條第1項以因而查獲其他正犯或�
 - 《毒品危害防制條例》第11條之1：三、四級毒品的罰鍰與講習（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=11-1）
 - 《毒品危害防制條例》第17條：供出來源與自白的減輕規定（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=17）
 - 《毒品危害防制條例》第19條：供犯罪所用之物與財產的沒收（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=19）
-
-本文是一般法律資訊，不能取代律師依扣押清單、鑑定報告與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：被查到的量比較多，就會被當成要賣嗎？
@@ -4283,9 +4243,7 @@ A：依《毒品危害防制條例》第17條第1項，犯第4條至第8條、�
 
 需要個別評估，可參考妨害性自主案件辯護服務（https://defense.shichilawfirm.com/criminal-defense/sex-offense/）、台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）。作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（23 項）
 
 - 《中華民國刑法》第169條：誣告罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=169）
 - 《中華民國刑法》第221條：強制性交罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=221）
@@ -4413,9 +4371,7 @@ A：法律沒有規定每件案件都必須委任律師，但此類案件罪名�
 
 事務所對這類案件的說明見傷害與暴力案件（https://defense.shichilawfirm.com/criminal-defense/violence/），服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（8 項）
 
 - 《中華民國刑法》第23條：正當防衛（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=23）
 - 《中華民國刑法》第277條：傷害罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=277）
@@ -4425,8 +4381,6 @@ A：法律沒有規定每件案件都必須委任律師，但此類案件罪名�
 - 《刑事訴訟法》第237條：告訴期間（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=237）
 - 《刑事訴訟法》第238條：撤回告訴（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=238）
 - 最高法院111年度台上字第3235號刑事判決：直接迫近侵害與預備最後緊接著手的判斷
-
-本文是一般法律資訊，不能取代律師依影像、診斷證明、筆錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：對方先動手，我還手就一定是正當防衛嗎？
@@ -4505,15 +4459,11 @@ A：告訴乃論之罪，告訴人依刑事訴訟法第238條第1項得於第一
 
 通常由對方報案地的警察機關通知到場，再移送地檢署。服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），相關案件說明見傷害與暴力案件（https://defense.shichilawfirm.com/criminal-defense/violence/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（3 項）
 
 - 《中華民國刑法》第304條：強制罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=304）
 - 《中華民國刑法》第305條：恐嚇危害安全罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=305）
 - 《中華民國刑法》第346條：恐嚇取財罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=346）
-
-本文是一般法律資訊，不能取代律師依對話紀錄、筆錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：只是傳訊息說「你給我小心一點」，會構成恐嚇嗎？
@@ -4594,9 +4544,7 @@ A：有可能。對方先挑釁不會讓你的威脅內容變成合法。雙方�
 
 事務所對這類案件的說明見傷害與暴力案件（https://defense.shichilawfirm.com/criminal-defense/violence/）與羈押與交保（https://defense.shichilawfirm.com/criminal-defense/bail/），服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（15 項）
 
 - 《中華民國刑法》第10條：重傷的定義（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=10）
 - 《中華民國刑法》第13條：故意（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=13）
@@ -4613,8 +4561,6 @@ A：有可能。對方先挑釁不會讓你的威脅內容變成合法。雙方�
 - 《刑事訴訟法》第31條之1：偵查中羈押審查之指定辯護（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=31-1）
 - 《刑事訴訟法》第95條：訊問前應告知事項（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=95）
 - 《刑事訴訟法》第101條：羈押要件（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=101）
-
-本文是一般法律資訊，不能取代律師依影像、診斷證明、筆錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：對方沒有死，為什麼還是用殺人罪偵辦？
@@ -4705,17 +4651,13 @@ A：審判中是。刑事訴訟法第31條第1項第1款規定，最輕本刑為
 
 如果事情已經進入羈押或交保階段，可參考羈押庭流程（https://defense.shichilawfirm.com/process/detention-hearing/）與交保之後要注意什麼（https://defense.shichilawfirm.com/process/after-bail-conditions/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（5 項）
 
 - 《中華民國刑法》第302條：私行拘禁、剝奪行動自由（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=302）
 - 《中華民國刑法》第302條之1：加重妨害自由（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=302-1）
 - 《中華民國刑法》第303條：對直系血親尊親屬犯之加重（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=303）
 - 《中華民國刑法》第304條：強制罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=304）
 - 《中華民國刑法》第308條：告訴乃論的範圍（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=308）
-
-本文是一般法律資訊，不能取代律師依筆錄、影像、對話紀錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：只是把人鎖在房間裡幾分鐘，也算妨害自由嗎？
@@ -4826,9 +4768,7 @@ A：《中華民國刑法》第302條與第302條之1的條文沒有規定須告
 
 通常由事故地的交通警察單位通知到場製作筆錄，再移送地檢署。事務所的相關說明見車禍過失傷害（https://defense.shichilawfirm.com/criminal-defense/traffic-injury/），服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（7 項）
 
 - 《中華民國刑法》第41條：易科罰金（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=41）
 - 《中華民國刑法》第59條：犯罪情狀顯可憫恕時的酌量減刑（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=59）
@@ -4837,8 +4777,6 @@ A：《中華民國刑法》第302條與第302條之1的條文沒有規定須告
 - 《中華民國刑法》第284條：過失傷害罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=284）
 - 《中華民國刑法》第287條：告訴乃論（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=287）
 - 臺灣高等法院113年度交上訴字第112號刑事判決：說明駕駛人的在場、救護、必要處置與表明身分義務，以及經對方同意離場時的個案判斷。
-
-本文是一般法律資訊，不能取代律師依行車影像、筆錄、診斷證明與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：車禍不是我的錯，我離開也算肇事逃逸嗎？
@@ -5071,9 +5009,7 @@ A：可能，但仍須符合犯罪情狀顯可憫恕、科以最低度刑仍嫌�
 
 時起法律事務所的車禍過失傷害辯護服務（https://defense.shichilawfirm.com/criminal-defense/traffic-injury/）可進一步查看肇責、保險、調解與偵查的處理方向。若已收到通知，可先參考警詢前的準備與權利（https://defense.shichilawfirm.com/process/police-notice/）及地檢署偵查庭流程（https://defense.shichilawfirm.com/blog/prosecutor-witness-to-defendant-guide/）。服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者與承辦領域見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（25 項）
 
 - 《中華民國刑法》第276條：過失致死（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=276）
 - 《中華民國刑法》第284條：過失傷害與過失重傷（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=284）
@@ -5202,9 +5138,7 @@ A：只有車輛或財物損害、沒有人受傷時，不成立中華民國刑�
 
 台中槍砲案件的辯護，常涉及槍枝鑑定、持有或寄藏、共同持有、來源供述、量刑或刑事上訴。是否適合委任，須依扣案物、鑑定、筆錄、通訊、持有關係及案件階段面談判斷。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（7 項）
 
 - 《槍砲彈藥刀械管制條例》第4條：槍砲、彈藥、刀械的定義（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080047&flno=4）
 - 《槍砲彈藥刀械管制條例》第5條：槍砲彈藥非經許可不得持有（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080047&flno=5）
@@ -5213,8 +5147,6 @@ A：只有車輛或財物損害、沒有人受傷時，不成立中華民國刑�
 - 《槍砲彈藥刀械管制條例》第12條：子彈的刑責（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080047&flno=12）
 - 《槍砲彈藥刀械管制條例》第13條：主要組成零件的刑責（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080047&flno=13）
 - 《槍砲彈藥刀械管制條例》第18條：自首、報繳與供述來源的減免（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080047&flno=18）
-
-本文是一般法律資訊，不能取代律師依鑑定報告、對話紀錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：空氣槍也屬於槍砲條例管制的槍嗎？
@@ -5534,7 +5466,7 @@ A：依《槍砲彈藥刀械管制條例》第18條，自首並報繳全部槍�
 
 不一定。法院須認定違反第74條第2項第1款至第8款所定負擔且情節重大，並認為緩刑難收預期效果及有執行刑罰必要。
 
-#### 官方法源
+法規依據（20 項）
 
 - 《中華民國刑法》第74條｜緩刑期間與得命履行的負擔（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=74）
 - 《中華民國刑法》第75條｜應撤銷緩刑（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=75）
@@ -5688,9 +5620,7 @@ A：法律沒有規定一律幾天後入監或執行。依《刑事訴訟法》�
 
 如果你是因為帳戶被利用而同時具有被害人與被告身分，處理方式不同，可參考帳戶被當人頭帳戶會被起訴嗎（https://defense.shichilawfirm.com/blog/mule-account-self-protection/）與警示帳戶怎麼解除（https://defense.shichilawfirm.com/blog/warning-account-removal-guide/）。事務所承辦的詐欺案件說明見詐欺案件（https://defense.shichilawfirm.com/criminal-defense/fraud/），服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（15 項）
 
 - 《金融機構及提供虛擬資產服務之事業或人員防制詐欺犯罪危害應遵循事項辦法》第27條、第28條、第30條、第52條至第55條、第69條（https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380271）
 - 《存款帳戶及其疑似不法或顯屬異常交易管理辦法》第11條：警示帳戶剩餘款項發還（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0380199&flno=11）
@@ -5707,8 +5637,6 @@ A：法律沒有規定一律幾天後入監或執行。依《刑事訴訟法》�
 - 《民法》第184條：侵權行為（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184）
 - 《民法》第185條：共同侵權行為（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=185）
 - 《民法》第197條：侵權行為請求權時效（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=197）
-
-本文是一般法律資訊，不能取代律師依匯款紀錄、報案資料、帳戶餘額與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：發現被詐騙後，第一時間該做什麼？
@@ -5880,9 +5808,7 @@ A：有。民法第197條第1項規定，侵權行為損害賠償請求權，自
 
 張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）處理傷害與暴力案件時，會先把衝突時間軸、雙方行為、影像、傷勢、因果關係與其他同時被指控的罪名分開核對；若要談和解，再把刑事撤告、民事損害項目、證明文件與履行方式分開整理。時起法律事務所的傷害與暴力案件辯護服務（https://defense.shichilawfirm.com/criminal-defense/violence/）說明台中與嘉義承辦範圍，服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（17 項）
 
 - 《中華民國刑法》第10條第4項：重傷定義（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=10）
 - 《中華民國刑法》第277條：普通傷害及傷害致死、致重傷（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=277）
@@ -6388,9 +6314,7 @@ A：不等於。《刑事訴訟法》第436條規定，開始再審裁定確定�
 
 案件若同時涉及刑事酒駕、交通事故或駕照工作需求，可向張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）說明完整狀況。服務內容與地點可見刑事辯護（https://defense.shichilawfirm.com/criminal-defense/）、台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）及嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（18 項）
 
 - 《道路交通管理處罰條例》第65條：裁決後不繳納罰鍰的處理（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=65）
 - 《道路交通管理處罰條例》沿革及施行日期（https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0040012）
@@ -6782,7 +6706,7 @@ A：可以。依《刑事訴訟法》第27條，被告得隨時選任辯護人�
 
 裁判原則於確定後執行。一般可上訴的簡易判決有送達後20日的上訴期間；判決確定後，再由《刑事訴訟法》第457條所定檢察署檢察官指揮執行，沒有一律幾天內寄出執行通知的規定。
 
-#### 官方法源
+法規依據（6 項）
 
 - 《刑事訴訟法》第449條至第455條之1｜法務部全國法規資料庫（https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001）
 - 《刑事訴訟法》第349條：上訴期間｜法務部全國法規資料庫（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=349）
@@ -6937,9 +6861,7 @@ A：法律沒有規定固定天數。刑事訴訟法第453條要求法院立即�
 
 如果判決還沒確定、還在想要不要爭取，先看刑事判決不服怎麼上訴（https://defense.shichilawfirm.com/process/criminal-appeal-guide/）。家屬不論在台中或嘉義，都可以帶著判決書與執行資料到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），由張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）協助核對刑期計算。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（15 項）
 
 - 《中華民國刑法》第51條：數罪併罰的應執行刑（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=51）
 - 《中華民國刑法》第77條：假釋的條件與不適用情形（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=77）
@@ -6956,8 +6878,6 @@ A：法律沒有規定固定天數。刑事訴訟法第453條要求法院立即�
 - 《監獄行刑法》第118條：法務部許可或不許可假釋（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0040001&flno=118）
 - 《監獄行刑法》第138條：保護管束命令送達後的釋放（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0040001&flno=138）
 - 《受刑人假釋實施辦法》第13條、第14條：釋放前銜接與文件（https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040066）
-
-本文是一般法律資訊，不能取代律師依判決書、執行資料與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：假釋過了多久可以出來？
@@ -7363,7 +7283,7 @@ A：詐欺、加重詐欺、恐嚇危害安全及酒後駕車等，通常不因�
 
 所以「犯罪所得發還被害人」不是一份和解書就自動完成，也不能把權利人與一般債權人的資格混在一起。準備時至少要整理裁判確定證明、沒收或追徵標的、權利基礎、執行名義、匯款或受領紀錄，以及聲請金額如何對應被害損失。
 
-#### 官方法源
+法規依據（11 項）
 
 本文於2026年10月11日依下列法務部全國法規資料庫現行條文核對：
 
@@ -7481,9 +7401,7 @@ A：不宜。依《中華民國刑法》第38條之3第3項，沒收裁判於確
 
 告訴期間與申訴期間不同：刑事告訴是知悉犯人後六個月內；申訴則依上面第14條的規定，分一般與權勢性騷擾計算。越早處理，越不容易錯過期限。要不要提告、要不要和解，都由你自己決定。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（10 項）
 
 - 《性騷擾防治法》第2條：性騷擾與權勢性騷擾的定義（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050074&flno=2）
 - 《性騷擾防治法》第14條：申訴期間與管道（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050074&flno=14）
@@ -7495,8 +7413,6 @@ A：不宜。依《中華民國刑法》第38條之3第3項，沒收裁判於確
 - 《刑事訴訟法》第237條：告訴期間（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=237）
 - 《刑事訴訟法》第238條：撤回告訴（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=238）
 - 《刑事訴訟法》第252條：應為不起訴處分的情形（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=252）
-
-本文是一般法律資訊，不能取代律師依筆錄、現場影像與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：接觸時間很短，也可能有刑事責任嗎？
@@ -7733,9 +7649,7 @@ A：有。被害人可依《性騷擾防治法》第14條提出申訴，申訴�
 
 事務所服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），羈押與交保相關說明見羈押與交保（https://defense.shichilawfirm.com/criminal-defense/bail/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（13 項）
 
 - 《刑事訴訟法》第71條：傳喚被告（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=71）
 - 《刑事訴訟法》第71條之1：通知犯罪嫌疑人到場（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=71-1）
@@ -7750,8 +7664,6 @@ A：有。被害人可依《性騷擾防治法》第14條提出申訴，申訴�
 - 《刑事訴訟法》第228條：偵查的開始與到場後的處置（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=228）
 - 《執行拘提逮捕解送使用戒具實施辦法》第3條、第5條至第8條（https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030058）
 - 《中華民國刑法》第62條：自首（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=62）
-
-本文是一般法律資訊，不能取代律師依通知書、傳票、通緝書與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：接到警局通知書自己去做筆錄，會被上銬嗎？
@@ -7844,9 +7756,7 @@ A：不一定。刑法第62條的自首，須對於「未發覺之罪」自首�
 
 本文作者張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）處理刑事案件時，會先把進入前的同意、退去要求、雙方對話與現場影像排成時間軸，再分別檢查侵入住宅及其他可能罪名的證據。相關辯護服務可參考傷害、恐嚇、強盜與妨害自由辯護（https://defense.shichilawfirm.com/criminal-defense/violence/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（9 項）
 
 - 《中華民國刑法》第41條：易科罰金與易服社會勞動（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=41）
 - 《中華民國刑法》第74條：緩刑要件（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=74）
@@ -7857,8 +7767,6 @@ A：不一定。刑法第62條的自首，須對於「未發覺之罪」自首�
 - 《刑事訴訟法》第238條：撤回告訴（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=238）
 - 《刑事訴訟法》第252條：應為不起訴處分的情形（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=252）
 - 《刑事訴訟法》第303條：應諭知不受理判決的情形（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=303）
-
-本文是一般法律資訊，不能取代律師依對話紀錄、租約、影像與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：侵入住宅罪會判多久？初犯可以易科罰金嗎？
@@ -8803,9 +8711,7 @@ A：不一樣。刑事訴訟法第110條的具保停止羈押，是請求以具�
 
 違反保護令同時牽涉民事保護令主文與刑事偵查，諮詢時最好攜帶完整裁定、送達資料、報案資料與原始通訊紀錄。服務地點可見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），律師經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（26 項）
 
 - 《家庭暴力防治法》第9條：保護令種類（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050071&flno=9）
 - 《家庭暴力防治法》第2條：家庭暴力等用詞定義（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050071&flno=2）
@@ -8833,8 +8739,6 @@ A：不一樣。刑事訴訟法第110條的具保停止羈押，是請求以具�
 - 《家庭暴力防治法》第11條：管轄法院（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050071&flno=11）
 - 《家庭暴力防治法》第12條：聲請方式與保密住居所（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050071&flno=12）
 - 《家庭暴力防治法》第13條：審理程序、不得調解和解（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050071&flno=13）
-
-本文是一般法律資訊，不能取代律師依保護令完整主文、送達資料、實際往來及全部卷證所作的個別法律意見。
 
 常見問題：
 Q：保護令寫了很多項，只要違反任何一項都會被判刑嗎？
@@ -8967,9 +8871,7 @@ A：有立即危險先離開現場並撥110；需要保護與通報諮詢可撥1
 
 撤回書所視為的不起訴處分確定後，原則上受《刑事訴訟法》第260條限制；只有發現法定的新事實、新證據，或具有該條所列《刑事訴訟法》第420條特定再審原因時，才可能對同一案件再行起訴。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（8 項）
 
 - 《刑事訴訟法》第252條：應為不起訴處分的法定情形（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=252）
 - 《刑事訴訟法》第253條：微罪案件的職權不起訴（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=253）
@@ -9049,9 +8951,7 @@ A：有立即危險先離開現場並撥110；需要保護與通報諮詢可撥1
 
 在台中或嘉義發生的車禍，通常由事故地的警察機關製作筆錄，並移送地檢署；是否被通知到案、到哪個機關，一律以通知書、傳票或裁判書記載的承辦機關為準。駕照狀態與事故鑑定資料備齊後，可以帶到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），先釐清過失與加重的問題。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（9 項）
 
 - 《道路交通管理處罰條例》第21條：無照駕駛之行政處罰（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=21）（115年10月31日施行）
 - 行政院115年10月28日院臺交字第1151027653號令：第21條等修正條文施行日期（https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032199/ch01/type1/gov01/num1/Eg.pdf）
@@ -9062,8 +8962,6 @@ A：有立即危險先離開現場並撥110；需要保護與通報諮詢可撥1
 - 《中華民國刑法》第276條：過失致死罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=276）
 - 《中華民國刑法》第287條：告訴乃論之罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=287）
 - 《刑事訴訟法》第238條：撤回告訴（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=238）
-
-本文是一般法律資訊，不能取代律師依筆錄、事故鑑定與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：沒有駕照開車，只要出車禍就會加重刑罰嗎？
@@ -9287,9 +9185,7 @@ A：《中華民國刑法》第287條規定第284條的過失傷害須告訴乃�
 
 期限都很短，要儘快確認日期。程序是否違法、證據能否使用，由法院依個案判斷。不論在台中或嘉義，採樣由哪個機關執行、許可或傳票由誰簽發、要向哪個法院聲請，以許可書、傳票、通知書或筆錄記載的承辦機關為準。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（6 項）
 
 - 《刑事訴訟法》第205條之2：強制採取尿液等生物檢體（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=205-2）
 - 《刑事訴訟法》第93條之1：二十四小時不予計入的法定障礙事由（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=93-1）
@@ -9297,8 +9193,6 @@ A：《中華民國刑法》第287條規定第284條的過失傷害須告訴乃�
 - 《毒品危害防制條例》第20條：觀察、勒戒與強制戒治（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=20）
 - 《毒品危害防制條例》第23條之1：拘提逮捕到場者聲請觀察勒戒的二十四小時期限（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=23-1）
 - 《毒品危害防制條例》第25條：保護管束或不起訴後的採驗尿液（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=25）
-
-本文是一般法律資訊，不能取代律師依筆錄、許可書、檢驗報告與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：被警察帶回警局要我驗尿，我可以拒絕嗎？
@@ -9414,9 +9308,7 @@ A：依《毒品危害防制條例》第23條之1第1項，被告因拘提或逮
 
 要說明自己的經濟狀況、或評估要不要聲明異議，可以帶著判決書、繳納通知與收支資料，到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）與張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）討論。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（8 項）
 
 - 《中華民國刑法》第41條：徒刑、拘役易科罰金與易服社會勞動（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=41）
 - 《中華民國刑法》第42條：罰金的繳納、分期與易服勞役（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=42）
@@ -9426,8 +9318,6 @@ A：依《毒品危害防制條例》第23條之1第1項，被告因拘提或逮
 - 《刑事訴訟法》第479條：易服社會勞動或易服勞役由檢察官命令（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=479）
 - 《刑事訴訟法》第480條：易服勞役與社會勞動準用停止執行規定（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=480）
 - 《刑事訴訟法》第484條：對執行指揮聲明異議（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=484）
-
-本文是一般法律資訊，不能取代律師依判決書、繳納通知與完整財務資料所作的個別法律意見。
 
 常見問題：
 Q：易科罰金分期繳不出來，也是一律改服勞役嗎？
@@ -9512,16 +9402,12 @@ A：依《中華民國刑法》第42條之1第1項，罰金改服勞役時，原
 
 服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（4 項）
 
 - 《中華民國刑法》第30條：幫助犯（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=30）
 - 《中華民國刑法》第266條：賭博罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=266）
 - 《中華民國刑法》第268條：圖利供給賭場或聚眾賭博罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=268）
 - 《社會秩序維護法》第84條：職業賭博場所賭博（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080067&flno=84）
-
-本文是一般法律資訊，不能取代律師依現場查扣資料、營運方式、筆錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：在撲克協會或競技館打德州撲克，會被抓嗎？
@@ -9633,9 +9519,7 @@ A：刑法第266條第4項規定，犯同條第1項之罪，當場賭博的器�
 
 影片拍攝時間早於本文更新日，內容如與現行條文不同，以本文所列官方法源為準。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（14 項）
 
 - 《詐欺犯罪危害防制條例》第2條：用詞定義（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080226&flno=2）
 - 《詐欺犯罪危害防制條例》第43條：依金額加重（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080226&flno=43）
@@ -9651,8 +9535,6 @@ A：刑法第266條第4項規定，犯同條第1項之罪，當場賭博的器�
 - 臺灣臺北地方法院113年度訴字第797號刑事判決：欠缺依附關係的加重與減刑規定分別比較
 - 《中華民國刑法》第339條：詐欺取財罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=339）
 - 《中華民國刑法》第339條之4：加重詐欺罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=339-4）
-
-本文是一般法律資訊，不能取代律師依行為時間、金流、分工與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：詐欺金額多少會適用加重規定？
@@ -9752,9 +9634,7 @@ A：依詐欺犯罪危害防制條例第2條第1款，詐欺犯罪指刑法第33
 
 也就是說，餘罪要先就它本身處斷；能不能和已確定的刑合併，仍要回到前面「裁判確定前」與易科罰金那幾關逐一檢查。定刑裁定與各案執行紀錄也會影響假釋最低執行期間的核算，門檻及審查會通過後的釋放程序可見假釋條件與出監流程（https://defense.shichilawfirm.com/blog/parole-conditions-guide/）。判決還沒確定的，先看刑事判決不服怎麼上訴（https://defense.shichilawfirm.com/process/criminal-appeal-guide/）；常見的詐欺案件類型，可見詐欺罪辯護（https://defense.shichilawfirm.com/criminal-defense/fraud/）。整理好判決清單後，可帶到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）逐案核對。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（7 項）
 
 - 《中華民國刑法》第41條：易科罰金與易服社會勞動（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=41）
 - 《中華民國刑法》第50條：數罪併罰與不併合的情形（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=50）
@@ -9763,8 +9643,6 @@ A：依詐欺犯罪危害防制條例第2條第1款，詐欺犯罪指刑法第33
 - 《中華民國刑法》第53條：二裁判以上的併罰（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=53）
 - 《刑事訴訟法》第477條：聲請定應執行刑（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=477）
 - 最高法院112年度台抗字第1599號刑事裁定：以所涉數罪中最早判決確定日為併罰基準，其他各罪須在此前犯下
-
-本文是一般法律資訊，不能取代律師依各份判決書與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：好幾個罪的刑期，是全部加起來就是我要關的時間嗎？
@@ -9862,9 +9740,7 @@ A：《中華民國刑法》第52條規定，數罪併罰，於裁判確定後�
 
 整理好現場位置與影像後，可以到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）與張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）逐一核對；更多傷害與暴力案件，見暴力犯罪辯護（https://defense.shichilawfirm.com/criminal-defense/violence/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（7 項）
 
 - 《中華民國刑法》第23條：正當防衛（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=23）
 - 《中華民國刑法》第28條：共同正犯（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=28）
@@ -9873,8 +9749,6 @@ A：《中華民國刑法》第52條規定，數罪併罰，於裁判確定後�
 - 《中華民國刑法》第277條：傷害罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=277）
 - 《中華民國刑法》第283條：聚眾鬥毆罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=283）
 - 《中華民國刑法》第287條：傷害罪告訴乃論（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=287）
-
-本文是一般法律資訊，不能取代律師依現場影像、筆錄、診斷證明與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：刑法第150條所說的聚眾，三個人在現場就算嗎？
@@ -9961,7 +9835,7 @@ A：普通傷害罪（《中華民國刑法》第277條第1項）依第287條須
 
 帶著通知書、現場資料和估價單，可以到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），與張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）一起判斷是要爭執故意與損害，還是先處理和解。
 
-#### 本文依據哪些官方法源？
+法規依據（8 項）
 
 本文引用的法源，均於2026年10月23日依全國法規資料庫現行版本查核：
 
@@ -9973,8 +9847,6 @@ A：普通傷害罪（《中華民國刑法》第277條第1項）依第287條須
 - 《刑事訴訟法》第237條：告訴期間（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=237）
 - 《刑事訴訟法》第238條：撤回告訴（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=238）
 - 《刑事訴訟法》第239條：告訴不可分（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=239）
-
-本文是一般法律資訊，不能取代律師依現場影像、估價資料與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：砸車、刮車或刺破輪胎，會成立毀損罪嗎？
@@ -10079,7 +9951,7 @@ A：不是。《中華民國刑法》第353條處罰毀壞他人建築物，處�
 
 這類案件多半由告訴人直接向地檢署提出告訴，檢察官傳喚雙方說明並調取資料。服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
+法規依據（13 項）
 
 本文引用的法源，均於2026年10月31日依全國法規資料庫現行版本查核：
 
@@ -10096,8 +9968,6 @@ A：不是。《中華民國刑法》第353條處罰毀壞他人建築物，處�
 - 《刑事訴訟法》第232條：犯罪被害人的告訴權（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=232）
 - 《刑事訴訟法》第237條：告訴期間（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=237）
 - 《刑事訴訟法》第376條：不得上訴第三審的案件（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=376）
-
-本文是一般法律資訊，不能取代律師依職務權限、交易資料、筆錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：背信罪會判多久？
@@ -10222,9 +10092,7 @@ A：原則上不行。刑事訴訟法第376條第1項第6款把刑法第342條�
 
 暴力案件的整體辯護方向，可參考暴力犯罪辯護（https://defense.shichilawfirm.com/criminal-defense/violence/）；需要帶著通知書與紀錄當面討論，可到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（6 項）
 
 - 《民法》第1084條：父母保護教養未成年子女（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=1084）
 - 《民法》第1085條：父母得於必要範圍內懲戒子女（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=1085）
@@ -10232,8 +10100,6 @@ A：原則上不行。刑事訴訟法第376條第1項第6款把刑法第342條�
 - 《中華民國刑法》第286條：對未滿十八歲之人凌虐、妨害身心健全發育（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=286）
 - 《兒童及少年福利與權益保障法》第49條：對兒童及少年不得為的行為（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=49）
 - 《兒童及少年福利與權益保障法》第97條：違反第49條第1項的罰鍰（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=97）
-
-本文是一般法律資訊，不能取代律師依事發經過、傷勢與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：我是孩子的爸媽，有管教權，打小孩也會犯法嗎？
@@ -10558,9 +10424,7 @@ A：可先向執行檢察署提出羈押起訖與相關文件要求核對；如�
 
 這類案件多半是現行犯逮捕，製作筆錄後移送地檢署，由檢察官訊問並決定後續。被起訴後的程序見收到起訴書怎麼辦（https://defense.shichilawfirm.com/process/indictment-received/）。服務地點見台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）與嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/），作者經歷見張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（10 項）
 
 - 《中華民國刑法》第41條：易科罰金與易服社會勞動（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=41）
 - 《中華民國刑法》第57條：科刑輕重的審酌事項（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=57）
@@ -10572,8 +10436,6 @@ A：可先向執行檢察署提出羈押起訖與相關文件要求核對；如�
 - 《中華民國刑法》第185條之3：不能安全駕駛罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=185-3）
 - 《中華民國刑法》第277條：傷害罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=277）
 - 《中華民國刑法》第305條：恐嚇危害安全罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=305）
-
-本文是一般法律資訊，不能取代律師依密錄器影像、筆錄、診斷證明與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：只是甩開警察的手，也算妨害公務嗎？
@@ -10702,8 +10564,6 @@ A：先準備警察通知書、筆錄、密錄器或現場錄影、行車紀錄�
 - 《個人資料保護法》第42條：非法變更、刪除個人資料檔案罪（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=42）
 - 《個人資料保護法》第45條：告訴乃論與例外（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=45）
 - 《個人資料保護法》第51條：不適用本法的情形（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=51）
-
-本文是一般法律資訊，不能取代律師依貼文內容、截圖、對話紀錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：我只把對方的名字和電話貼出來，也算個資嗎？
@@ -10850,7 +10710,7 @@ A：可能仍有爭議。個人資料保護法第19條第1項第3款、第7款�
 
 如果法院判斷證人屆時多半無法出庭，依刑事訴訟法第276條，可以提前在審判日之前訊問該證人。
 
-#### 官方法源
+法規依據（6 項）
 
 本文於2026年10月11日依下列法務部全國法規資料庫現行條文核對：
 
@@ -11092,9 +10952,7 @@ A：不一定。報警、提出告訴、檢察官偵查與起訴是不同程序�
 
 不確定怎麼問的人，先把想問的事實列出來，再改成一題一個事實的短句，會比一口氣問很多事清楚。判決後如果不服，可參考刑事上訴（https://defense.shichilawfirm.com/process/criminal-appeal-guide/）。想在開庭前先把詰問題目順過一遍，可以到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）與張榮成律師（https://defense.shichilawfirm.com/lawyers/zhang-rong-cheng/）討論。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（18 項）
 
 - 《刑事訴訟法》第159條：傳聞法則（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=159）
 - 《刑事訴訟法》第163條：聲請調查證據與詢問（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=163）
@@ -11114,8 +10972,6 @@ A：不一定。報警、提出告訴、檢察官偵查與起訴是不同程序�
 - 《刑事訴訟法》第167條之4：異議無理由（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=167-4）
 - 《刑事訴訟法》第167條之5：異議有理由（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=167-5）
 - 《刑事訴訟法》第167條之6：處分不得聲明不服（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=167-6）
-
-本文是一般法律資訊，不能取代律師依起訴書、筆錄與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：證人上台後，是誰先問、誰後問？
@@ -11212,9 +11068,7 @@ A：《刑事訴訟法》第166條之7第2項列出十類，例如與案件無�
 2. 逐字核對：簽之前再讀一遍，確定每一個日期、金額與帳戶都沒有寫錯。
 3. 確認程序走到哪裡：已經收到起訴書的，撤告與付款的期程更要配合審判進度，可參考收到起訴書怎麼辦（https://defense.shichilawfirm.com/process/indictment-received/）；需要逐條討論文字時，可以到台中總所（https://defense.shichilawfirm.com/locations/taichung-west/）或嘉義分所（https://defense.shichilawfirm.com/locations/chiayi/）。
 
-#### 本文依據哪些官方法源？
-
-本文引用的法源：
+法規依據（12 項）
 
 - 《民法》第736條：和解的定義（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=736）
 - 《民法》第737條：和解的效力（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=737）
@@ -11228,8 +11082,6 @@ A：《刑事訴訟法》第166條之7第2項列出十類，例如與案件無�
 - 《鄉鎮市調解條例》第27條：調解經核定的效力（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020003&flno=27）
 - 《鄉鎮市調解條例》第28條：告訴乃論事件調解成立視為撤回告訴（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020003&flno=28）
 - 《公證法》第13條：公證書載明逕受強制執行（https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0010010&flno=13）
-
-本文是一般法律資訊，不能取代律師依案件內容、和解書文字與完整卷證所作的個別法律意見。
 
 常見問題：
 Q：簽了和解書，刑事案件是不是就結束了？
